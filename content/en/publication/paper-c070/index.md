@@ -35,6 +35,4 @@ doi: "10.14778/3827998.3828016"
 links:
   - name: "arXiv"
     url: "https://arxiv.org/abs/2608.07945"
-  - name: "Project"
-    url: "https://longaspire.github.io/publication/"
 ---

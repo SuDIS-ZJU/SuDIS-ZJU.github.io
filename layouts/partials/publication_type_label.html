@@ -1,0 +1,11 @@
+{{- $labels := dict
+  "paper-conference" "Conference paper"
+  "inproceedings" "Conference paper"
+  "paper-journal" "Journal article"
+  "article-journal" "Journal article"
+  "paper-preprint" "Preprint"
+  "paper-demo" "Demo"
+  "paper-workshop" "Workshop"
+  "paper-tutorial" "Tutorial"
+-}}
+{{- return (index $labels . | default .) -}}

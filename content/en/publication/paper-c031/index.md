@@ -44,6 +44,4 @@ links:
     url: "https://dblp.org/rec/conf/acl/Zhang00S0CM24"
   - name: "arXiv"
     url: "https://arxiv.org/abs/2309.08168"
-  - name: "Project"
-    url: "https://longaspire.github.io/publication/"
 ---

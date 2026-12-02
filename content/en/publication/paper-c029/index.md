@@ -12,8 +12,8 @@ author_links:
     url: "/authors/hongwei-yuan/home/"
   - name: "Huan Li"
     url: "/authors/huan-li/home/"
-date: "2024-01-01"
-publishDate: "2024-01-01"
+date: "2025-01-01"
+publishDate: "2025-01-01"
 publication_types:
   - "paper-conference"
 publication: "The 39th Annual AAAI Conference on Artificial Intelligence (AAAI)"
@@ -22,9 +22,13 @@ publication_kind: "conference"
 slug: "paper-c029"
 design:
   css_class: single-language-section
+venue_short: "AAAI"
 venue_rankings:
   - "CCF-A"
   - "CORE-A*"
+pages: "25778-25786"
+volume: "39"
+issue: "24"
 abstract: "Large language models (LLMs) have significantly advanced the performance of various natural language processing tasks, including text-to-SQL. Current LLM-based text-to-SQL schemes mainly focus on improving the understanding of natural language questions (NLQs) or refining the quality of generated SQLs. While these strategies are effective, they often address specific, nuanced aspects. In contrast, humans approach text-to-SQL with a holistic view, applying transitional logical reasoning across multiple steps to arrive at the final answer. We believe LLMs can leverage human cognitive processes to achieve greater accuracy in text-to-SQL. In this paper, we present COGSQL, a framework featuring a suite of tailored models and strategies aimed at replicating human cognitive processes for enhanced LLM-based text-to-SQL. COGSQL consists of three key modules: (1) SQL preparation: we employ a coarse-to-fine schema linking and syntax keyword prediction, akin to how human recall and align key concepts for better understanding. (2) SQL generation: we introduce a concept-enhanced chain-of-thought prompting, enhancing NLQ interpretation and SQL composition of LLMs, similar to humans drafting SQL query. (3) SQL correction: we develop NLQ consistency and result consistency techniques to correct various errors, mirroring how humans evaluate and refine reasoning. We conduct extensive experiments using diverse benchmarks and LLMs. The results and analysis verify the effectiveness and generalizability of COGSQL."
 keywords:
   - "cogsql"
@@ -39,6 +43,4 @@ doi: "10.1609/aaai.v39i24.34770"
 links:
   - name: "DBLP"
     url: "https://dblp.org/rec/conf/aaai/YuanTCSCL25"
-  - name: "Project"
-    url: "https://longaspire.github.io/publication/"
 ---

@@ -1,10 +1,25 @@
 ---
 title: "AlayaDB: The data foundation for efficient and effective long-context LLM inference"
 authors:
-  - "Yangsen Deng"
-  - "[et al."
-  - "including Huan Li]"
-  - "and Bo Tang"
+  - "Yangshen Deng"
+  - "Zhengxin You"
+  - "Long Xiang"
+  - "Qilong Li"
+  - "Peiqi Yuan"
+  - "Zhaoyang Hong"
+  - "Yitao Zheng"
+  - "Wanting Li"
+  - "Runzhong Li"
+  - "Haotian Liu"
+  - "Kyriakos Mouratidis"
+  - "Man Lung Yiu"
+  - "Huan Li"
+  - "Qiaomu Shen"
+  - "Rui Mao"
+  - "Bo Tang"
+author_links:
+  - name: "Huan Li"
+    url: "/authors/huan-li/home/"
 date: "2025-01-01"
 publishDate: "2025-01-01"
 publication_types:
@@ -36,6 +51,4 @@ links:
     url: "https://dblp.org/rec/conf/sigmod/DengYXLYHZLLLMY25"
   - name: "arXiv"
     url: "https://arxiv.org/abs/2504.10326"
-  - name: "Project"
-    url: "https://longaspire.github.io/publication/"
 ---

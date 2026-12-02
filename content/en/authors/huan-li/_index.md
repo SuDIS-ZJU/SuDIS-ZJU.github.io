@@ -44,6 +44,14 @@ publications:
       - "CCF-A"
       - "CORE-A*"
     url: "/en/publication/paper-c066/"
+  - title: "SafeLoad: Efficient admission control framework for identifying memory-overloading queries in cloud data warehouses"
+    venue: "The 52nd International Conference on Very Large Data Bases (VLDB)"
+    year: 2026
+    kind: "Journal · Conference"
+    rankings:
+      - "CCF-A"
+      - "CORE-A*"
+    url: "/en/publication/paper-c049/"
   - title: "ScaleSense: Cost-Intelligent Scaling Framework via Learned Resource Estimation in Alibaba AnalyticDB"
     venue: "The 52nd International Conference on Very Large Data Bases (VLDB) Industry"
     year: 2026
@@ -62,13 +70,21 @@ publications:
       - "IF: 23.8 (Year 2023)"
     url: "/en/publication/paper-j021/"
   - title: "CoIDO: Efficient data selection for visual instruction tuning via coupled importance-diversity optimization"
-    venue: "The 39 Annual Conference on Neural Information Processing Systems (NeurIPS)"
+    venue: "The 39th Annual Conference on Neural Information Processing Systems (NeurIPS)"
     year: 2025
     kind: "Conference"
     rankings:
       - "CCF-A"
       - "CORE-A*"
     url: "/en/publication/paper-c040/"
+  - title: "CogSQL: A Cognitive framework for enhancing large language models in text-to-SQL translation"
+    venue: "The 39th Annual AAAI Conference on Artificial Intelligence (AAAI)"
+    year: 2025
+    kind: "Conference"
+    rankings:
+      - "CCF-A"
+      - "CORE-A*"
+    url: "/en/publication/paper-c029/"
   - title: "HMI: Hierarchical knowledge management for efficient multi-tenant inference in pretrained language models"
     venue: "The VLDB Journal (VLDBJ)"
     year: 2025
@@ -78,6 +94,14 @@ publications:
       - "CORE-A*"
       - "IF: 4.04 (Year 2023)"
     url: "/en/publication/paper-j017/"
+  - title: "HyperMR: Efficient hypergraph-enhanced matrix storage on compute-in-memory architecture"
+    venue: "2025 ACM SIGMOD International Conference on Management of Data (SIGMOD)"
+    year: 2025
+    kind: "Conference"
+    rankings:
+      - "CCF-A"
+      - "CORE-A*"
+    url: "/en/publication/paper-c033/"
   - title: "NLCTables: A dataset for marrying natural language conditions with table discovery"
     venue: "The 48th International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)"
     year: 2025
@@ -86,14 +110,6 @@ publications:
       - "CCF-A"
       - "CORE-A*"
     url: "/en/publication/paper-c047/"
-  - title: "SafeLoad: Efficient admission control framework for identifying memory-overloading queries in cloud data warehouses"
-    venue: "The 51th International Conference on Very Large Data Bases (VLDB)"
-    year: 2025
-    kind: "Conference"
-    rankings:
-      - "CCF-A"
-      - "CORE-A*"
-    url: "/en/publication/paper-c049/"
   - title: "Train Small, Infer Large: Memory-efficient LoRA training for large language models"
     venue: "The 13th International Conference on Learning Representations (ICLR)"
     year: 2025
@@ -101,14 +117,6 @@ publications:
     rankings:
       - "CORE-A*"
     url: "/en/publication/paper-c056/"
-  - title: "CogSQL: A Cognitive framework for enhancing large language models in text-to-SQL translation"
-    venue: "The 39th Annual AAAI Conference on Artificial Intelligence (AAAI)"
-    year: 2024
-    kind: "Conference"
-    rankings:
-      - "CCF-A"
-      - "CORE-A*"
-    url: "/en/publication/paper-c029/"
   - title: "Draft & verify: Lossless large language model acceleration via self-speculative decoding"
     venue: "The 62nd Annual Meeting of the Association for Computational Linguistics (ACL)"
     year: 2024
@@ -117,14 +125,6 @@ publications:
       - "CCF-A"
       - "CORE-A*"
     url: "/en/publication/paper-c031/"
-  - title: "HyperMR: Efficient hypergraph-enhanced matrix storage on compute-in-memory architecture"
-    venue: "2025 ACM SIGMOD International Conference on Management of Data (SIGMOD)"
-    year: 2024
-    kind: "Conference"
-    rankings:
-      - "CCF-A"
-      - "CORE-A*"
-    url: "/en/publication/paper-c033/"
 user_groups:
   - "Principal Investigators"
 ---

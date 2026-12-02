@@ -42,6 +42,4 @@ links:
     url: "https://dblp.org/rec/journals/tkde/LiuLLCC23"
   - name: "arXiv"
     url: "https://arxiv.org/abs/2304.08838"
-  - name: "Project"
-    url: "https://longaspire.github.io/publication/"
 ---

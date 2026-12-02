@@ -40,6 +40,6 @@ aliases:
 links:
   - name: "DBLP"
     url: "https://dblp.org/rec/journals/pvldb/LiYTLJ22"
-  - name: "Project"
-    url: "https://longaspire.github.io/publication/"
+  - name: "Open Access"
+    url: "https://longaspire.github.io/publication/edge-sketch/VLDB_2022_GreenOA.pdf"
 ---

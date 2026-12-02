@@ -86,9 +86,9 @@ publications:
       - "CCF-A"
       - "CORE-A*"
     url: "/en/publication/paper-c031/"
-  - title: "Preventing the popular item embedding based attack in federated recommendations"
+  - title: "Preventing the Popular Item Embedding Based Attack in Federated Recommendations"
     venue: "The 40th IEEE International Conference on Data Engineering (ICDE)"
-    year: 2023
+    year: 2024
     kind: "Conference"
     rankings:
       - "CCF-A"

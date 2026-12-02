@@ -37,6 +37,4 @@ links:
     url: "https://dblp.org/rec/conf/edbt/Liu00CS21"
   - name: "arXiv"
     url: "https://arxiv.org/abs/2010.03910"
-  - name: "Project"
-    url: "https://longaspire.github.io/publication/"
 ---

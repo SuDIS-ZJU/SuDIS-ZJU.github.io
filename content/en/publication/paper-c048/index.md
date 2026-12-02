@@ -16,8 +16,8 @@ date: "2025-01-01"
 publishDate: "2025-01-01"
 publication_types:
   - "paper-conference"
-publication: "The 39 Annual Conference on Neural Information Processing Systems (NeurIPS)"
-venue: "The 39 Annual Conference on Neural Information Processing Systems (NeurIPS)"
+publication: "The 39th Annual Conference on Neural Information Processing Systems (NeurIPS)"
+venue: "The 39th Annual Conference on Neural Information Processing Systems (NeurIPS)"
 publication_kind: "conference"
 slug: "paper-c048"
 design:
@@ -41,6 +41,4 @@ doi: "10.48550/arxiv.2502.14704"
 links:
   - name: "DBLP"
     url: "https://dblp.org/rec/journals/corr/abs-2502-14704"
-  - name: "Project"
-    url: "https://longaspire.github.io/publication/"
 ---

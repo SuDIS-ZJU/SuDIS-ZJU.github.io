@@ -4,7 +4,12 @@ authors:
   - "Zhenye Yang"
   - "Jinpeng Chen"
   - "Huan Li"
-  - "et al"
+  - "Xiongnan Jin"
+  - "Xuanyang Li"
+  - "Junwei Zhang"
+  - "Hongbo Gao"
+  - "Kaimin Wei"
+  - "Senzhang Wang"
 author_links:
   - name: "Huan Li"
     url: "/authors/huan-li/home/"
@@ -39,6 +44,4 @@ links:
     url: "https://dblp.org/rec/conf/cikm/Yang0LJLZ0WW25"
   - name: "arXiv"
     url: "https://arxiv.org/abs/2508.10669"
-  - name: "Project"
-    url: "https://longaspire.github.io/publication/"
 ---

@@ -16,8 +16,8 @@ date: "2025-01-01"
 publishDate: "2025-01-01"
 publication_types:
   - "paper-conference"
-publication: "The 63rd Annual Meeting of the Association for Computational Linguistics (ACL) Findings"
-venue: "The 63rd Annual Meeting of the Association for Computational Linguistics (ACL) Findings"
+publication: "Findings of the Association for Computational Linguistics: ACL 2025"
+venue: "Findings of the Association for Computational Linguistics: ACL 2025"
 publication_kind: "conference"
 slug: "paper-c052"
 design:
@@ -38,6 +38,6 @@ keywords:
   - "artificial intelligence"
 doi: "10.18653/v1/2025.findings-acl.452"
 links:
-  - name: "Project"
-    url: "https://longaspire.github.io/publication/"
+  - name: "Publisher"
+    url: "https://aclanthology.org/2025.findings-acl.452/"
 ---

@@ -38,6 +38,6 @@ doi: "10.1109/icde.2019.00258"
 links:
   - name: "DBLP"
     url: "https://dblp.org/rec/conf/icde/0003LS0019"
-  - name: "Project"
-    url: "https://longaspire.github.io/publication/"
+  - name: "Poster"
+    url: "https://longaspire.github.io/publication/dense/poster-dense.pdf"
 ---

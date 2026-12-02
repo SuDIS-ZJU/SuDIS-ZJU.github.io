@@ -8,6 +8,8 @@ authors:
   - "Bo Tang"
   - "Huan Li"
 author_links:
+  - name: "Yu Lei"
+    url: "/authors/yu-lei/home/"
   - name: "Huan Li"
     url: "/authors/huan-li/home/"
 date: "2025-01-01"
@@ -37,6 +39,4 @@ doi: "10.1145/3722212.3725138"
 links:
   - name: "DBLP"
     url: "https://dblp.org/rec/conf/sigmod/0010J0JT025"
-  - name: "Project"
-    url: "https://longaspire.github.io/publication/"
 ---

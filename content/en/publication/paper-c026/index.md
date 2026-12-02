@@ -11,10 +11,10 @@ author_links:
 date: "2023-01-01"
 publishDate: "2023-01-01"
 publication_types:
-  - "paper-conference"
+  - "paper-journal"
 publication: "Geoinformatica (Special Issue of SSTD21 Best Papers)"
 venue: "Geoinformatica (Special Issue of SSTD21 Best Papers)"
-publication_kind: "conference"
+publication_kind: "journal"
 slug: "paper-c026"
 design:
   css_class: single-language-section
@@ -37,6 +37,4 @@ aliases:
 links:
   - name: "DBLP"
     url: "https://dblp.org/rec/journals/geoinformatica/ChanLLL23"
-  - name: "Project"
-    url: "https://longaspire.github.io/publication/"
 ---

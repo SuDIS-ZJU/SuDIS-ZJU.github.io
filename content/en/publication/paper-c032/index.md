@@ -45,6 +45,4 @@ links:
     url: "https://dblp.org/rec/conf/www/0001L00QJ24"
   - name: "arXiv"
     url: "https://arxiv.org/abs/2402.14041"
-  - name: "Project"
-    url: "https://longaspire.github.io/publication/"
 ---

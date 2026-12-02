@@ -39,6 +39,4 @@ links:
     url: "https://dblp.org/rec/conf/icde/Li0C0J23"
   - name: "arXiv"
     url: "https://arxiv.org/abs/2302.13022"
-  - name: "Project"
-    url: "https://longaspire.github.io/publication/"
 ---

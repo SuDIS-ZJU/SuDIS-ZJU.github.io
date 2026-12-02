@@ -42,6 +42,4 @@ doi: "10.1145/3774904.3792356"
 links:
   - name: "DBLP"
     url: "https://dblp.org/rec/conf/www/ChenHCLYWJWT26"
-  - name: "Project"
-    url: "https://longaspire.github.io/publication/"
 ---

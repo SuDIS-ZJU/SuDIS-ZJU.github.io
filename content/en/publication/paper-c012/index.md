@@ -37,6 +37,4 @@ links:
     url: "https://dblp.org/rec/journals/pvldb/LiuLLCS21"
   - name: "arXiv"
     url: "https://arxiv.org/abs/2104.05480"
-  - name: "Project"
-    url: "https://longaspire.github.io/publication/"
 ---

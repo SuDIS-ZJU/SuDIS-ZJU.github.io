@@ -20,9 +20,9 @@ internships:
 social: []
 publications:
   - title: "DeXOR: Enabling XOR in Decimal Space for Streaming Lossless Compression of Floating-point Data"
-    venue: "The 51th International Conference on Very Large Data Bases (VLDB)"
-    year: 2025
-    kind: "Conference"
+    venue: "The 52nd International Conference on Very Large Data Bases (VLDB)"
+    year: 2026
+    kind: "Journal · Conference"
     rankings:
       - "CCF-A"
       - "CORE-A*"

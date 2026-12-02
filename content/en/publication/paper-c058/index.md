@@ -24,6 +24,7 @@ author_links:
 date: "2026-01-01"
 publishDate: "2026-01-01"
 publication_types:
+  - "paper-conference"
   - "paper-demo"
 publication: "2026 ACM SIGMOD International Conference on Management of Data (SIGMOD) Demo"
 venue: "2026 ACM SIGMOD International Conference on Management of Data (SIGMOD) Demo"
@@ -48,6 +49,5 @@ keywords:
   - "pipeline transport"
 doi: "10.1145/3788853.3801580"
 links:
-  - name: "Project"
-    url: "https://longaspire.github.io/publication/"
+  []
 ---

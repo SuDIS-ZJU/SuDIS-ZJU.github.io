@@ -54,6 +54,4 @@ links:
     url: "https://dblp.org/rec/journals/corr/abs-2604-05546"
   - name: "arXiv"
     url: "https://arxiv.org/abs/2604.05546v1"
-  - name: "Project"
-    url: "https://longaspire.github.io/publication/"
 ---

@@ -25,7 +25,7 @@ social:
     link: "https://scholar.google.com/citations?user=43lbAIwAAAAJ&hl=zh-CN"
 publications:
   - title: "CoIDO: Efficient data selection for visual instruction tuning via coupled importance-diversity optimization"
-    venue: "The 39 Annual Conference on Neural Information Processing Systems (NeurIPS)"
+    venue: "The 39th Annual Conference on Neural Information Processing Systems (NeurIPS)"
     year: 2025
     kind: "Conference"
     rankings:

@@ -21,10 +21,19 @@ internships:
   - "Ant Group"
 social: []
 publications:
+  - title: "VERSE: Improving Tabular Data Tasks with Versatile Schema Description Encoding Based on LLM"
+    venue: "The 53rd International Conference on Very Large Data Bases (VLDB 2027), PVLDB Volume 20"
+    year: 2027
+    kind: "Conference"
+    accepted: true
+    rankings:
+      - "CCF-A"
+      - "CORE-A*"
+    url: "/en/publication/paper-c076/"
   - title: "ChronosBI: Supercharging LLM-Powered Business Intelligence Pipelines with Semantic Caching and Cost Planning"
     venue: "2026 ACM SIGMOD International Conference on Management of Data (SIGMOD) Demo"
     year: 2026
-    kind: "Demo"
+    kind: "Conference · Demo"
     rankings:
       - "CCF-A"
       - "CORE-A*"
@@ -33,6 +42,7 @@ publications:
     venue: "ACM International Conference on Information and Knowledge Management (CIKM) 2026"
     year: 2026
     kind: "Conference"
+    accepted: true
     rankings:
       - "CCF-B"
       - "CORE-A"
