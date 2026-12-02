@@ -1,0 +1,43 @@
+name: Build and audit public site
+description: Build the public Hugo site using the pinned version and audit rendered output.
+runs:
+  using: composite
+  steps:
+    - name: Read Hugo version
+      shell: bash
+      run: |
+        test "$(awk 'END { print NR }' .hugo-version)" = 1
+        version="$(cat .hugo-version)"
+        [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+        echo "HUGO_VERSION=$version" >> "$GITHUB_ENV"
+
+    - name: Restore Hugo's default cache
+      uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+      with:
+        path: ~/.cache/hugo_cache
+        key: ${{ runner.os }}-hugo-${{ hashFiles('.hugo-version', '**/go.mod') }}
+        restore-keys: |
+          ${{ runner.os }}-hugo-
+
+    - name: Setup Hugo
+      uses: peaceiris/actions-hugo@d1c81a15d4e6dca7086a17b9c2565cb70fd576bf # v3
+      with:
+        hugo-version: ${{ env.HUGO_VERSION }}
+        extended: true
+
+    - name: Build production site
+      shell: bash
+      env:
+        HUGO_ENVIRONMENT: production
+      run: |
+        hugo --environment production --minify --destination ./public
+        test -f public/en/publication/paper-c070/index.html
+        test -f public/authors/feiyang-ren/home/index.html
+        test -f public/zh/index.html
+        test -f public/zh/post/index.html
+        test ! -e public/zh/publication/paper-c070/index.html
+        test ! -e public/authors/feiyang-ren/home/zh/index.html
+
+    - name: Audit rendered public site
+      shell: bash
+      run: python3 scripts/audit_site.py public
