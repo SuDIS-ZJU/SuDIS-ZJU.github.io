@@ -17,10 +17,12 @@
 
       <div class="form-row mb-4">
         <div class="col-auto">
-          <input type="search" class="filter-search form-control form-control-sm" placeholder="{{ i18n "search_placeholder" }}" autocapitalize="off" autocomplete="off" autocorrect="off" role="textbox" spellcheck="false">
+          <label class="sr-only" for="publication-search">{{ if eq .Lang "zh" }}搜索论文{{ else }}Search publications{{ end }}</label>
+          <input id="publication-search" type="search" class="filter-search form-control form-control-sm" placeholder="{{ i18n "search_placeholder" }}" autocapitalize="off" autocomplete="off" autocorrect="off" role="textbox" spellcheck="false">
         </div>
         <div class="col-auto">
-          <select class="pub-filters pubtype-select form-control form-control-sm" data-filter-group="pubtype">
+          <label class="sr-only" for="publication-type-filter">{{ if eq .Lang "zh" }}按类型筛选{{ else }}Filter by publication type{{ end }}</label>
+          <select id="publication-type-filter" class="pub-filters pubtype-select form-control form-control-sm" data-filter-group="pubtype">
             <option value="*">{{ if eq .Lang "zh" }}类型{{ else }}Type{{ end }}</option>
             {{ range $index, $taxonomy := site.Taxonomies.publication_types }}
             <option value=".pubtype-{{ $index }}">
@@ -30,7 +32,8 @@
           </select>
         </div>
         <div class="col-auto">
-          <select class="pub-filters form-control form-control-sm" data-filter-group="year">
+          <label class="sr-only" for="publication-year-filter">{{ if eq .Lang "zh" }}按年份筛选{{ else }}Filter by year{{ end }}</label>
+          <select id="publication-year-filter" class="pub-filters form-control form-control-sm" data-filter-group="year">
             <option value="*">{{ i18n "date" }}</option>
             {{ $years_sorted := $.Scratch.GetSortedMapValues "years" }}
             {{ range $year := sort $years_sorted "" "desc" }}
@@ -51,9 +54,9 @@
               <div class="media-body">
                 <div class="section-subheading article-title mb-0 mt-0"><a href="{{ $item_link }}">{{ $item.Title }}</a></div>
                 {{ with $item.Params.summary }}
-                <a href="{{ $item_link }}" class="summary-link"><div class="article-style">{{ . | markdownify | emojify }}</div></a>
+                <div class="article-style">{{ . | markdownify | emojify }}</div>
                 {{ else with $item.Params.abstract }}
-                <a href="{{ $item_link }}" class="summary-link"><div class="article-style">{{ . | markdownify | emojify | truncate (site.Params.abstract_length | default 135) }}</div></a>
+                <div class="article-style">{{ . | markdownify | emojify | truncate (site.Params.abstract_length | default 135) }}</div>
                 {{ end }}
                 <div class="stream-meta article-metadata">
                   <div>{{ partial "page_metadata_authors" $item }}</div>
