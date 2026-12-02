@@ -12,10 +12,10 @@ author_links:
 date: "2021-01-01"
 publishDate: "2021-01-01"
 publication_types:
-  - "paper-conference"
+  - "paper-journal"
 publication: "MDPI Sensors, 21(11), 3838"
 venue: "MDPI Sensors, 21(11), 3838"
-publication_kind: "conference"
+publication_kind: "journal"
 slug: "paper-c009"
 design:
   css_class: single-language-section
@@ -41,6 +41,4 @@ links:
     url: "https://dblp.org/rec/journals/sensors/UmairCCLL21"
   - name: "arXiv"
     url: "https://arxiv.org/pdf/2101.07196.pdf"
-  - name: "Project"
-    url: "https://longaspire.github.io/publication/"
 ---

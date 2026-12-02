@@ -39,6 +39,4 @@ doi: "10.1145/3725407"
 links:
   - name: "DBLP"
     url: "https://dblp.org/rec/journals/pacmmod/ZhangLZLTC25"
-  - name: "Project"
-    url: "https://longaspire.github.io/publication/"
 ---

@@ -18,7 +18,15 @@ interests:
 internships: []
 social: []
 publications:
-  []
+  - title: "OrangeTree: A Linear and Tree-based Time Series Forecasting Model Supporting Multiple Input and Output Lengths"
+    venue: "The 40th Annual Conference on Neural Information Processing Systems (NeurIPS), Main Track"
+    year: 2026
+    kind: "Conference"
+    accepted: true
+    rankings:
+      - "CCF-A"
+      - "CORE-A*"
+    url: "/en/publication/paper-c080/"
 user_groups:
   - "Phd Students"
 ---

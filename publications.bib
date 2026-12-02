@@ -1,9 +1,11 @@
 @inproceedings{paper-c001,
-  title = {E2C2: Efficient and effective camera calibration in indoor environments},
+  title = {E²C²: Efficient and Effective Camera Calibration in Indoor Environments},
   author = {Huan Li and Pai Peng and Hua Lu and Lidan Shou and Ke Chen and Gang Chen},
-  year = {2018},
-  booktitle = {The 2015 ACM International Joint Conference on Pervasive and Ubiquitous Computing (Ubicomp)},
+  year = {2015},
+  booktitle = {UbiComp/ISWC '15 Adjunct},
   doi = {10.1145/2800835.2800841},
+  publisher = {ACM},
+  pages = {9-12},
   keywords = {e2c2; efficient; effective; camera; calibration; indoor; environments},
   abstract = {Camera calibration helps users better interact with the surrounding environments. In this work, we aim at accelerating camera calibration in an indoor setting, by selecting a small but sufficient set of keypoints. Our framework consists of two phases: In the offline phase, we cluster photos labeled with Wi-Fi and gyro sensor data according to a learned distance metric. Photos in each cluster form a “co-scene”. We further select a few frequently appearing keypoints in each co-scene as “useful keypoints” (UKPs). In the online phase, when a query is issued, only UKPs from the nearest co-scene are selected, and subsequently we infer extrinsic camera parameters with multiple view geometry (MVG) technique. Experimental results show that our framework is effective and efficient to support calibration.},
   url = {https://dblp.org/rec/conf/huc/LiPLS0015}
@@ -21,24 +23,29 @@
 }
 
 @inproceedings{paper-c003,
-  title = {Vita: A versatile toolkit for generating indoor mobility data for real-world buildings},
+  title = {Vita: A Versatile Toolkit for Generating Indoor Mobility Data for Real-World Buildings},
   author = {Huan Li and Hua Lu and Xin Chen and Gang Chen and Ke Chen and Lidan Shou},
-  year = {2018},
+  year = {2016},
   booktitle = {The 42nd International Conference on Very Large Data Bases (VLDB)},
   doi = {10.14778/3007263.3007282},
+  publisher = {VLDB Endowment},
+  pages = {1453-1456},
+  volume = {9},
+  number = {13},
   keywords = {vita; versatile; toolkit; generating; indoor; mobility; data; real},
   abstract = {We demonstrate a generic, user-configurable toolkit for generating different types of indoor mobility data for real-world buildings. Our prototype generates the desired data in a three-layer pipeline. The Infrastructure Layer accepts industry-standard digital building information (DBI) files to generate the host indoor environment, allowing users to configure the generation of a variety of positioning devices, such as Wi-Fi, Bluetooth, RFID, etc. The Moving Object Layer offers the functionality of defining objects or trajectories, with configurable indoor moving patterns, distribution models, and sampling frequencies. The Positioning Layer generates synthetic signal strength measurements known as raw RSSI1 measurements according to the positioning device data and trajectory data generated at relevant layers. It also generates different types of indoor positioning data through the customization of all typical indoor positioning methods on the raw RSSI data.},
   url = {https://dblp.org/rec/journals/pvldb/LiLCCCS16}
 }
 
 @inproceedings{paper-c004,
-  title = {Finding most popular indoor semantic locations using uncertain mobility data (extended abstract)},
+  title = {Finding Most Popular Indoor Semantic Locations Using Uncertain Mobility Data (Extended Abstract)},
   author = {Huan Li and Hua Lu and Lidan Shou and Gang Chen and Ke Chen},
   year = {2019},
   booktitle = {The 35th IEEE International Conference on Data Engineering (ICDE)},
   doi = {10.1109/icde.2019.00264},
+  publisher = {IEEE},
+  pages = {2139-2140},
   keywords = {finding; most; popular; indoor; semantic; locations; uncertain; mobility; computer science; scalability},
-  abstract = {Knowing popular indoor locations can benefit many applications like exhibition planning and location-based advertising, among others. In this work, we use uncertain historical indoor mobility data to find the top-k popular indoor semantic locations with the highest flow values. In the data we use, an object positioning report contains a set of samples, each consisting of an indoor location and a corresponding probability. The problem is challenging due to the difficulty in obtaining reliable flow values and the heavy computational workload on probabilistic samples for large numbers of objects. To address the first challenge, we propose an indoor flow definition that takes into account both data uncertainty and indoor topology. To efficiently compute flows for individual indoor semantic locations, we design data structures for facilitating accessing the relevant data, a data reduction method that reduces the intermediate data to process, and an overall flow computing algorithm. Furthermore, we design search algorithms for finding the top-k popular indoor semantic locations. All proposals are evaluated extensively on real and synthetic data. The evaluation results show that our data reduction method significantly reduces the data volume in computing, our search algorithms are efficient and scalable, and the top-k popular semantic locations returned are in good accord with ground truth.},
   url = {https://dblp.org/rec/conf/icde/00030S0019}
 }
 
@@ -86,11 +93,11 @@
   url = {https://dblp.org/rec/conf/icde/LiuFLLCCX20}
 }
 
-@inproceedings{paper-c009,
+@article{paper-c009,
   title = {Impact of COVID-19 on adoption of IoT in healthcare, smart homes, smart buildings, smart cities, transportation and industrial IoT},
   author = {Muhammad Umair and Muhammad Aamir Cheema and Omer Cheema and Huan Li and Hua Lu},
   year = {2021},
-  booktitle = {MDPI Sensors, 21(11), 3838},
+  journal = {MDPI Sensors, 21(11), 3838},
   doi = {10.3390/s21113838},
   keywords = {impact; covid; adoption; iot; healthcare; smart; homes; buildings; internet of things; perspective (graphical)},
   abstract = {COVID-19 has disrupted normal life and has enforced a substantial change in the policies, priorities and activities of individuals, organisations and governments. These changes are proving to be a catalyst for technology and innovation. In this paper, we discuss the pandemic’s potential impact on the adoption of the Internet of Things (IoT) in various broad sectors, namely healthcare, smart homes, smart buildings, smart cities, transportation and industrial IoT. Our perspective and forecast of this impact on IoT adoption is based on a thorough research literature review, a careful examination of reports from leading consulting firms and interactions with several industry experts. For each of these sectors, we also provide the details of notable IoT initiatives taken in the wake of COVID-19. We also highlight the challenges that need to be addressed and important research directions that will facilitate accelerated IoT adoption.},
@@ -170,22 +177,26 @@
 }
 
 @inproceedings{paper-c016,
-  title = {GHive: A demonstration of GPU-accelerated query processing in Apache Hive},
-  author = {Haotian Liu and Bo Tang and [et al. and including Huan Li]},
+  title = {GHive: A Demonstration of GPU-Accelerated Query Processing in Apache Hive},
+  author = {Haotian Liu and Bo Tang and Jiashu Zhang and Yangshen Deng and Xinying Zheng and Qiaomu Shen and Xiao Yan and Dan Zeng and Zunyao Mao and Chaozu Zhang and Zhengxin You and Zhihao Wang and Runzhe Jiang and Fang Wang and Man Lung Yiu and Huan Li and Mingji Han and Qian Li and Zhenghai Luo},
   year = {2022},
   booktitle = {2022 ACM SIGMOD/PODS International Conference on Management of Data (SIGMOD)},
   doi = {10.1145/3514221.3520166},
+  publisher = {ACM},
+  pages = {2417-2420},
   keywords = {ghive; demonstration; gpu; accelerated; query; processing; apache; hive; computer science; online analytical processing},
-  abstract = {As a distributed, fault-tolerant data warehouse system for largescale data analytics, Apache Hive has been used for various applications in many organizations (e.g., Facebook, Amazon and Huawei). Meanwhile, it is a common practice to exploit the large degrees of parallelism of GPU to improve the performance of online analytical processing (OLAP) in database systems. This demo presents GHive, which enables Apache Hive to accelerate OLAP queries by jointly utilizing CPU and GPU in intelligent and efficient ways. The takeaways for SIGMOD attendees include: (1) the superior performance of GHive compared with vanilla Hive that only uses CPU; (2) intuitive visualizations of execution statistics for Hive and GHive to understand where the acceleration of GHive comes from; (3) detailed profiling of the time taken by each operator on CPU and GPU to show the advantages of GPU execution.},
+  abstract = {As a distributed, fault-tolerant data warehouse system for large-scale data analytics, Apache Hive has been used for various applications in many organizations (e.g., Facebook, Amazon and Huawei). Meanwhile, it is a common practice to exploit the large degrees of parallelism of GPU to improve the performance of online analytical processing (OLAP) in database systems. This demo presents GHive, which enables Apache Hive to accelerate OLAP queries by jointly utilizing CPU and GPU in intelligent and efficient ways. The takeaways for SIGMOD attendees include: (1) the superior performance of GHive compared with vanilla Hive that only uses CPU; (2) intuitive visualizations of execution statistics for Hive and GHive to understand where the acceleration of GHive comes from; (3) detailed profiling of the time taken by each operator on CPU and GPU to show the advantages of GPU execution.},
   url = {https://dblp.org/rec/conf/sigmod/LiuTZDZSYZMZYWJ22}
 }
 
 @inproceedings{paper-c017,
-  title = {GHive: Accelerating analytical query processing in Apache Hive via CPU-GPU heterogeneous computing},
-  author = {Haotian Liu and Bo Tang and [et al. and including Huan Li]},
+  title = {GHive: Accelerating Analytical Query Processing in Apache Hive via CPU-GPU Heterogeneous Computing},
+  author = {Haotian Liu and Bo Tang and Jiashu Zhang and Yangshen Deng and Xiao Yan and Xinying Zheng and Qiaomu Shen and Dan Zeng and Zunyao Mao and Chaozu Zhang and Zhengxin You and Zhihao Wang and Runzhe Jiang and Fang Wang and Man Lung Yiu and Huan Li and Mingji Han and Qian Li and Zhenghai Luo},
   year = {2022},
   booktitle = {13th Symposium on Cloud Computing (ACM SoCC) -- SIGMOD and SIGOPS co-sponsored},
   doi = {10.1145/3542929.3563503},
+  publisher = {ACM},
+  pages = {158-172},
   keywords = {ghive; accelerating; analytical; query; processing; apache; hive; cpu},
   abstract = {As a popular distributed data warehouse system, Apache Hive has been widely used for big data analytics in many organizations. Meanwhile, exploiting the massive parallelism of GPU to accelerate online analytical processing (OLAP) has been extensively explored in the database community. In this paper, we present GHive, which enhances CPU-based Hive via CPU-GPU heterogeneous computing. GHive is designed for the business intelligence applications and provides the same API as Hive for compatibility. To run SQL queries jointly on both CPU and GPU, GHive comes with three key techniques: (i) a novel data model gTable, which is column-based and enables efficient data movement between CPU memory and GPU memory; (ii) a GPU-based operator library Panda, which provides a complete set of SQL operators with extensively optimized GPU implementations; (iii) a hardware-aware MapReduce job placement scheme, which puts jobs judiciously on either GPU or CPU via a cost-based approach. In the experiments, we observe that GHive outperforms Hive in both query processing speed and operating expense on the Star Schema Benchmark (SSB).},
   url = {https://dblp.org/rec/conf/cloud/Liu0ZD0ZSZMZYWJ22}
@@ -219,8 +230,7 @@
   year = {2022},
   booktitle = {The International Workshop on Deep Learning for Knowledge Graphs (DL4KG)},
   keywords = {question; answering; system; over; temporal; knowledge; graph; embedding},
-  abstract = {Question Answering (QA) over knowledge graphs is a vital topic within information retrieval. Questions with temporal intent are a special case of questions for QA systems that have received only limited attention so far. In this paper, we study using temporal knowledge graph embeddings (TKGEs) for temporal QA. Firstly, we propose a microservice-based architecture for building temporal QA systems on pre-trained TKGE models. Secondly, we present a Bayesian model average (BMA) ensemble method, where results of several link prediction tasks on separated TKGE models are combined to find better answers. Within the system built using the microservice-based architecture, the experiments on two benchmark datasets show that BMA provides better results than the individual models. 1.},
-  url = {https://longaspire.github.io/publication/}
+  abstract = {Question Answering (QA) over knowledge graphs is a vital topic within information retrieval. Questions with temporal intent are a special case of questions for QA systems that have received only limited attention so far. In this paper, we study using temporal knowledge graph embeddings (TKGEs) for temporal QA. Firstly, we propose a microservice-based architecture for building temporal QA systems on pre-trained TKGE models. Secondly, we present a Bayesian model average (BMA) ensemble method, where results of several link prediction tasks on separated TKGE models are combined to find better answers. Within the system built using the microservice-based architecture, the experiments on two benchmark datasets show that BMA provides better results than the individual models. 1.}
 }
 
 @inproceedings{paper-c021,
@@ -274,21 +284,23 @@
 }
 
 @inproceedings{paper-c025,
-  title = {Preventing the popular item embedding based attack in federated recommendations},
+  title = {Preventing the Popular Item Embedding Based Attack in Federated Recommendations},
   author = {Jun Zhang and Huan Li and Dazhong Rong and Yan Zhao and Ke Chen and Lidan Shou},
-  year = {2023},
+  year = {2024},
   booktitle = {The 40th IEEE International Conference on Data Engineering (ICDE)},
   doi = {10.1109/icde60146.2024.00173},
+  publisher = {IEEE},
+  pages = {2179-2191},
   keywords = {preventing; popular; item; embedding; attack; federated; recommendations},
   abstract = {Privacy concerns have led to the rise of federated recommender systems (FRS), which can create personalized models across distributed clients. However, FRS is vulnerable to poisoning attacks, where malicious users manipulate gradients to promote their target items intentionally. Existing attacks against FRS have limitations, as they depend on specific models and prior knowledge, restricting their real-world applicability. In our exploration of practical FRS vulnerabilities, we devise a modelagnostic and prior-knowledge-free attack, named PIECK (Popular Item Embedding based Attack). The core module of PIECK is popular item mining, which leverages embedding changes during FRS training to effectively identify the popular items. Built upon the core module, PIECK branches into two diverse solutions: The PIECKIPE solution employs an item popularity enhancement module, which aligns the embeddings of targeted items with the mined popular items to increase item exposure. The PIECKUEA further enhances the robustness of the attack by using a user embedding approximation module, which approximates private user embeddings using mined popular items. Upon identifying PIECK, we evaluate existing federated defense methods and find them ineffective against PIECK, as poisonous gradients inevitably overwhelm the cold target items. We then propose a novel defense method by introducing two regularization terms during user training, which constrain item popularity enhancement and user embedding approximation while preserving FRS performance. We evaluate PIECK and its defense across two base models, three real datasets, four top-tier attacks, and six general defense methods, affirming the efficacy of both PIECK and its defense.},
   url = {https://dblp.org/rec/conf/icde/Zhang0RZ0S24}
 }
 
-@inproceedings{paper-c026,
+@article{paper-c026,
   title = {Time-constrained indoor keyword-aware routing: Foundations and extensions},
   author = {Harry Kai-Ho Chan and Tiantian Liu and Huan Li and Hua Lu},
   year = {2023},
-  booktitle = {Geoinformatica (Special Issue of SSTD21 Best Papers)},
+  journal = {Geoinformatica (Special Issue of SSTD21 Best Papers)},
   doi = {10.1007/s10707-023-00489-2},
   keywords = {time; constrained; indoor; keyword; aware; routing; foundations; extensions},
   abstract = {With the increasingly available indoor positioning technologies, indoor location-based services (LBS) are becoming popular. Among indoor LBS applications, indoor routing is particularly in demand. In the literature, there are several existing studies on indoor keyword-aware routing queries, each considering different criteria when finding an optimal route. However, none of these studies explicitly constraint the time budget for the route. In this paper, we propose a new problem formulation TIKRQ that considers the time needed for a user to complete the route, in addition to other criteria such as static cost and textual relevance. A set-based search algorithm and effective pruning strategies are proposed as the foundations of processing TIKRQ. To further enhance the practicability of TIKRQ, we study the extensions of TIKRQ and propose efficient solutions. First, we present two TIKRQ variants, namely preferred visiting order and absence of a target point. Second, we present a session-based TIKRQ that keeps track of and refines a user’s routing results when the user changes the query parameters. We conduct extensive experiments on both real and synthetic datasets to verify the efficiency of our proposals.},
@@ -320,9 +332,12 @@
 @inproceedings{paper-c029,
   title = {CogSQL: A Cognitive framework for enhancing large language models in text-to-SQL translation},
   author = {Hongwei Yuan and Xiu Tang and Ke Chen and Lidan Shou and Gang Chen and Huan Li},
-  year = {2024},
+  year = {2025},
   booktitle = {The 39th Annual AAAI Conference on Artificial Intelligence (AAAI)},
   doi = {10.1609/aaai.v39i24.34770},
+  pages = {25778-25786},
+  volume = {39},
+  number = {24},
   keywords = {cogsql; cognitive; framework; enhancing; large; language; models; text},
   abstract = {Large language models (LLMs) have significantly advanced the performance of various natural language processing tasks, including text-to-SQL. Current LLM-based text-to-SQL schemes mainly focus on improving the understanding of natural language questions (NLQs) or refining the quality of generated SQLs. While these strategies are effective, they often address specific, nuanced aspects. In contrast, humans approach text-to-SQL with a holistic view, applying transitional logical reasoning across multiple steps to arrive at the final answer. We believe LLMs can leverage human cognitive processes to achieve greater accuracy in text-to-SQL. In this paper, we present COGSQL, a framework featuring a suite of tailored models and strategies aimed at replicating human cognitive processes for enhanced LLM-based text-to-SQL. COGSQL consists of three key modules: (1) SQL preparation: we employ a coarse-to-fine schema linking and syntax keyword prediction, akin to how human recall and align key concepts for better understanding. (2) SQL generation: we introduce a concept-enhanced chain-of-thought prompting, enhancing NLQ interpretation and SQL composition of LLMs, similar to humans drafting SQL query. (3) SQL correction: we develop NLQ consistency and result consistency techniques to correct various errors, mirroring how humans evaluate and refine reasoning. We conduct extensive experiments using diverse benchmarks and LLMs. The results and analysis verify the effectiveness and generalizability of COGSQL.},
   url = {https://dblp.org/rec/conf/aaai/YuanTCSCL25}
@@ -368,7 +383,7 @@
 @inproceedings{paper-c033,
   title = {HyperMR: Efficient hypergraph-enhanced matrix storage on compute-in-memory architecture},
   author = {Yifan Wu and Ke Chen and Gang Chen and Dawei Jiang and Huan Li and Lidan Shou},
-  year = {2024},
+  year = {2025},
   booktitle = {2025 ACM SIGMOD International Conference on Management of Data (SIGMOD)},
   doi = {10.1145/3709695},
   keywords = {hypermr; efficient; hypergraph; enhanced; matrix; storage; compute; memory; architecture; computer science},
@@ -426,7 +441,7 @@
 
 @inproceedings{paper-c038,
   title = {AlayaDB: The data foundation for efficient and effective long-context LLM inference},
-  author = {Yangsen Deng and [et al. and including Huan Li] and and Bo Tang},
+  author = {Yangshen Deng and Zhengxin You and Long Xiang and Qilong Li and Peiqi Yuan and Zhaoyang Hong and Yitao Zheng and Wanting Li and Runzhong Li and Haotian Liu and Kyriakos Mouratidis and Man Lung Yiu and Huan Li and Qiaomu Shen and Rui Mao and Bo Tang},
   year = {2025},
   booktitle = {2025 ACM SIGMOD International Conference on Management of Data (SIGMOD)},
   doi = {10.1145/3722212.3724428},
@@ -454,7 +469,7 @@
   title = {CoIDO: Efficient data selection for visual instruction tuning via coupled importance-diversity optimization},
   author = {Yichen Yan and Ming Zhong and Qi Zhu and Xiaoling Gu and Jinpeng Chen and Huan Li},
   year = {2025},
-  booktitle = {The 39 Annual Conference on Neural Information Processing Systems (NeurIPS)},
+  booktitle = {The 39th Annual Conference on Neural Information Processing Systems (NeurIPS)},
   doi = {10.48550/arxiv.2510.17847},
   keywords = {coido; efficient; data; selection; visual; instruction; tuning; coupled; scalability; selection (genetic algorithm)},
   abstract = {Multimodal large language models (MLLMs) rely heavily on instruction tuning to align vision and language capabilities, yet the computational cost of training on large-scale datasets remains a major bottleneck. Existing data selection methods aim to mitigate this by selecting important and diverse subsets, but they often suffer from two critical drawbacks: high computational overhead from processing the entire dataset and suboptimal data selection due to separate treatment of im- portance and diversity. We introduce C O IDO, a novel dual-objective framework that jointly optimizes data importance and diversity to overcome these challenges. Unlike existing approaches that require costly evaluations across the whole dataset, C O IDO employs a lightweight plug-in scorer. This scorer is trained on just a small random subset of data to learn the distribution of the candidate set, drastically re- ducing computational demands. By leveraging a homoscedastic uncertainty-based formulation, C O IDO effectively balances importance and diversity during training, enabling the scorer to infer C O IDO scores for all samples. This unified scoring approach allows for direct ranking and selection of the most valuable subsets, completely avoiding the need for specialized algorithms. In our experiments, we train the C O IDO Scorer using only 20\% of randomly sampled data. Once trained, C O IDO is applied to the entire dataset to select a 20\% subset for instruction tuning. On the widely used LLaVA-1.5-7B model across ten downstream tasks, this selected subset achieves an impressive 98.2\% of the performance of full-data fine-tuning, on average. Moreover, C O IDO outperforms all competitors in terms of both efficiency (lowest training FLOPs) and aggregated accuracy. Our code is available at https://github.com/SuDIS-ZJU/CoIDO.},
@@ -464,9 +479,12 @@
 @inproceedings{paper-c041,
   title = {DeXOR: Enabling XOR in Decimal Space for Streaming Lossless Compression of Floating-point Data},
   author = {Chuanyi Lv and Huan Li and Dingyu Yang and Zhongle Xie and Lu Chen and Christian S. Jensen},
-  year = {2025},
-  booktitle = {The 51th International Conference on Very Large Data Bases (VLDB)},
+  year = {2026},
+  booktitle = {The 52nd International Conference on Very Large Data Bases (VLDB)},
   doi = {10.14778/3796195.3796200},
+  pages = {849-861},
+  volume = {19},
+  number = {5},
   keywords = {dexor; enabling; xor; decimal; space; streaming; lossless; compression},
   abstract = {With streaming floating-point numbers being increasingly prevalent, effective and efficient compression of such data is critical. Compression schemes must be able to exploit the similarity, or smoothness, of consecutive numbers and must be able to contend with extreme conditions, such as high-precision values or the absence of smoothness. We present DeXOR, a novel framework that enables decimal xor procedure to encode decimal-space longest common prefixes and suffixes, achieving optimal prefix reuse and effective redundancy elimination. To ensure accurate and low-cost decompression even with binary-decimal conversion errors, DeXOR incorporates 1) scaled truncation with error-tolerant rounding and 2) different bit management strategies optimized for decimal xor. Additionally, a robust exception handler enhances stability by managing floating-point exponents, maintaining high compression ratios under extreme conditions. In evaluations across 22 datasets, DeXOR surpasses state-of-the-art schemes, achieving a 15\% higher compression ratio and a 20\% faster decompression speed while maintaining a competitive compression speed. DeXOR also offers scalability under varying conditions and exhibits robustness in extreme scenarios where other schemes fail.},
   url = {https://dblp.org/rec/journals/pvldb/LvLYXCJ26}
@@ -474,10 +492,13 @@
 
 @inproceedings{paper-c042,
   title = {DiMA: Distinguishing resident and tourist preferences via multi-modal LLM alignment for out-of-town cross-domain recommendation},
-  author = {Fan Zhang and Jinpeng Chen and Tao Wang and Huan Li and Senzhang Wang and Feifei Kou and Ji Ye and Kaimin Wei and and Zhenye Yang},
-  year = {2025},
-  booktitle = {The 40th AAAI Conference on Artificial Intelligence (AAAI) ORAL},
+  author = {Fan Zhang and Jinpeng Chen and Tao Wang and Huan Li and Senzhang Wang and Feifei Kou and Ye Ji and Kaimin Wei and Zhenye Yang},
+  year = {2026},
+  booktitle = {The 40th AAAI Conference on Artificial Intelligence (AAAI), Oral},
   doi = {10.1609/aaai.v40i19.38663},
+  pages = {16262-16270},
+  volume = {40},
+  number = {19},
   keywords = {dima; distinguishing; resident; tourist; preferences; multi; modal; llm},
   abstract = {Out-of-Town (OOT) recommendation aims to provide personalized suggestions for users in unfamiliar cities. However, OOT recommendation faces two fundamental challenges: the difficulty of reasoning across modalities, as preference signals in disparate formats such as images and text are hard to compare; and the preference deviation problem, since a user’s resident and tourist preferences often diverge, rendering simple preference transfer ineffective. To address these challenges, we propose Distinguishing Resident and Tourist Preferences via Multi-Modal LLM Alignment for Out-of-Town Cross-Domain Recommendation (DiMA), a framework for re-ranking Points of Interest (POIs). To tackle the multimodal challenge, DiMA first leverages Multimodal Large Language Models and Large Language Models (LLMs) to transform heterogeneous POI data into unified semantic tags, enabling both cross-modal reasoning and efficient downstream processing. To address preference deviation, a “teacher” LLM executes a custom Chain-of-Thought (CoT) process to disentangle resident and tourist preferences from multi-city histories for re-ranking. Finally, a lightweight student model learns this CoT reasoning via Supervised Fine-Tuning and is then refined with Direct Preference Optimization to align with true user choices, with the potential to surpass the teacher. Extensive experiments on a real-world dataset demonstrate that DiMA significantly enhances the performance of baseline models in the OOT recommendation re-ranking task.},
   url = {https://dblp.org/rec/conf/aaai/ZhangCWLWKJWY26}
@@ -508,11 +529,13 @@
 }
 
 @inproceedings{paper-c045,
-  title = {Leveraging multimodal data and side users for diffusion cross-domain recommendation},
-  author = {Fan Zhang and Jinpeng Chen and Huan Li and et al},
+  title = {Leveraging Multimodal Data and Side Users for Diffusion Cross-Domain Recommendation},
+  author = {Fan Zhang and Jinpeng Chen and Huan Li and Senzhang Wang and Yuan Cao and Kaimin Wei and JianXiang He and Feifei Kou and Jinqing Wang},
   year = {2025},
-  booktitle = {The 33th ACM International Conference on Multimedia (MM)},
+  booktitle = {The 33rd ACM International Conference on Multimedia (MM)},
   doi = {10.1145/3746027.3754555},
+  publisher = {ACM},
+  pages = {6451-6460},
   keywords = {leveraging; multimodal; data; side; users; diffusion; cross; domain; leverage (statistics); recommender system},
   abstract = {Cross-domain recommendation (CDR) aims to address the persistent cold-start problem in Recommender Systems. Current CDR research concentrates on transferring cold-start users' information from the auxiliary domain to the target domain. However, these systems face two main issues: the underutilization of multimodal data, which hinders effective cross-domain alignment, and the neglect of side users who interact solely within the target domain, leading to inadequate learning of the target domain's vector space distribution. To address these issues, we propose a model leveraging Multimodal data and Side users for diffusion Cross-domain recommendation (MuSiC). We first employ a multimodal large language model to extract item multimodal features and leverage a large language model to uncover user features using prompt learning without fine-tuning. Secondly, we propose the cross-domain diffusion module to learn the generation of feature vectors in the target domain. This approach involves learning feature distribution from side users and understanding the patterns in cross-domain transformation through overlapping users. Subsequently, the trained diffusion module is used to generate feature vectors for cold-start users in the target domain, enabling the completion of cross-domain recommendation tasks. Finally, our experimental evaluation of the Amazon dataset confirms that MuSiC achieves state-of-the-art performance, significantly outperforming all selected baselines. Our code is available: https://anonymous.4open.science/r/MuSiC-310A/.},
   url = {https://dblp.org/rec/conf/mm/Zhang00W0WHKW25},
@@ -523,9 +546,12 @@
 @inproceedings{paper-c046,
   title = {MovSemCL: Movement-semantics contrastive learning for trajectory similarity},
   author = {Zhichen Lai and Hua Lu and Huan Li and Jialiang Li and Christian S. Jensen},
-  year = {2025},
-  booktitle = {The 40th AAAI Conference on Artificial Intelligence (AAAI) ORAL},
+  year = {2026},
+  booktitle = {The 40th AAAI Conference on Artificial Intelligence (AAAI), Oral},
   doi = {10.1609/aaai.v40i17.38526},
+  pages = {15036-15043},
+  volume = {40},
+  number = {17},
   keywords = {movsemcl; movement; semantics; contrastive; learning; trajectory; similarity},
   abstract = {Trajectory similarity computation is fundamental functionality that is used for, e.g., clustering, prediction, and anomaly detection. However, existing learning-based methods exhibit three key limitations: (1) insufficient modeling of trajectory semantics and hierarchy, lacking both movement dynamics extraction and multi-scale structural representation; (2) high computational costs due to point-wise encoding; and (3) use of physically implausible augmentations that distort trajectory semantics. To address these issues, we propose MovSemCL, a movement-semantics contrastive learning framework for trajectory similarity computation. MovSemCL first transforms raw GPS trajectories into movement-semantics features and then segments them into patches. Next, MovSemCL employs intra- and interpatch attentions to encode local as well as global trajectory patterns, enabling efficient hierarchical representation and reducing computational costs. Moreover, MovSemCL includes a curvature-guided augmentation strategy that preserves informative segments (e.g., turns and intersections) and masks redundant ones, generating physically plausible augmented views. Experiments on real-world datasets show that MovSemCL is capable of outperforming state-of-the-art methods, achieving mean ranks close to the ideal value of 1 at similarity search tasks and improvements by up to 20.3\% at heuristic approximation, while reducing inference latency by up to 43.4\%.},
   url = {https://dblp.org/rec/conf/aaai/LaiLLLJ26}
@@ -548,7 +574,7 @@
   title = {Not all data are good labels: On the self-supervised labeling for time series forecasting},
   author = {Yuxuan Yang and Dalin Zhang and Yuxuan Liang and Hua Lu and Gang Chen and Huan Li},
   year = {2025},
-  booktitle = {The 39 Annual Conference on Neural Information Processing Systems (NeurIPS)},
+  booktitle = {The 39th Annual Conference on Neural Information Processing Systems (NeurIPS)},
   doi = {10.48550/arxiv.2502.14704},
   keywords = {not; all; data; good; labels; self; supervised; labeling; series (stratigraphy); computer science},
   abstract = {Time Series Forecasting (TSF) is a crucial task in various domains, yet existing TSF models rely heavily on high-quality data and insufficiently exploit all available data. This paper explores a novel self-supervised approach to re-label time series datasets by inherently constructing candidate datasets. During the optimization of a simple reconstruction network, intermediates are used as pseudo labels in a self-supervised paradigm, improving generalization for any predictor. We introduce the SelfCorrection with Adaptive Mask (SCAM), which discards overfitted components and selectively replaces them with pseudo labels generated from reconstructions. Additionally, we incorporate Spectral Norm Regularization (SNR) to further suppress overfitting from a loss landscape perspective. Our experiments on eleven real-world datasets demonstrate that SCAM consistently improves the performance of various backbone models. This work offers a new perspective on constructing datasets and enhancing the generalization of TSF models through self-supervised learning. The code is available at https://github.com/SuDIS-ZJU/SCAM.},
@@ -558,9 +584,12 @@
 @inproceedings{paper-c049,
   title = {SafeLoad: Efficient admission control framework for identifying memory-overloading queries in cloud data warehouses},
   author = {Yifan Wu and Yuhan Li and Zhenhua Wang and Zhongle Xie and Dingyu Yang and Ke Chen and Lidan Shou and Bo Tang and Liang Lin and Huan Li and Gang Chen},
-  year = {2025},
-  booktitle = {The 51th International Conference on Very Large Data Bases (VLDB)},
+  year = {2026},
+  booktitle = {The 52nd International Conference on Very Large Data Bases (VLDB)},
   doi = {10.14778/3785297.3785311},
+  pages = {713-725},
+  volume = {19},
+  number = {4},
   keywords = {safeload; efficient; admission; control; framework; identifying; memory; overloading},
   abstract = {Memory overload is a common form of resource exhaustion in cloud data warehouses. When database queries fail due to memory overload, it not only wastes critical resources such as CPU time but also disrupts the execution of core business processes, as memory-overloading (MO) queries are typically part of complex workflows. If such queries are identified in advance and scheduled to memory-rich serverless clusters, it can prevent resource wastage and query execution failure. Therefore, cloud data warehouses desire an admission control framework with high prediction precision, interpretability, efficiency, and adaptability to effectively identify memory-overloading queries. However, existing admission control frameworks primarily focus on scenarios like SLA satisfaction and resource isolation, with limited precision in identifying MO queries. Moreover, there is a lack of publicly available MO-labeled datasets with workloads for training and benchmarking. To tackle these challenges, we propose SafeLoad, the first query admission control framework specifically designed to identify MO queries. Alongside, we release SafeBench, an open-source, industrial-scale benchmark for this task, which includes 150 million real queries. SafeLoad first filters out memory-safe queries using the interpretable discriminative rule. It then applies a hybrid architecture that integrates both a global model and cluster-level models, supplemented by a misprediction correction module to identify MO queries. Additionally, a self-tuning quota management mechanism dynamically adjusts prediction quotas per cluster to improve precision. Experimental results show that SafeLoad achieves state-of-the-art prediction performance with low online and offline time overhead. Specifically, SafeLoad improves precision by up to 66\% over the best baseline and reduces wasted CPU time by up to 8.09× compared to scenarios without SafeLoad.},
   url = {https://dblp.org/rec/journals/corr/abs-2601-01888}
@@ -581,7 +610,7 @@
 
 @inproceedings{paper-c051,
   title = {STEP: Stepwise curriculum learning for context-knowledge fusion in conversational recommendation},
-  author = {Zhenye Yang and Jinpeng Chen and Huan Li and et al},
+  author = {Zhenye Yang and Jinpeng Chen and Huan Li and Xiongnan Jin and Xuanyang Li and Junwei Zhang and Hongbo Gao and Kaimin Wei and Senzhang Wang},
   year = {2025},
   booktitle = {The 34th ACM International Conference on Information \& Knowledge Management (CIKM)},
   doi = {10.1145/3746252.3761186},
@@ -596,11 +625,10 @@
   title = {T^2DR: A two-tier deficiency-resistant framework for incomplete multimodal learning},
   author = {Han Lin and Xiu Tang and Huan Li and Wenxue Cao and Sai Wu and Chang Yao and Lidan Shou and Gang Chen},
   year = {2025},
-  booktitle = {The 63rd Annual Meeting of the Association for Computational Linguistics (ACL) Findings},
+  booktitle = {Findings of the Association for Computational Linguistics: ACL 2025},
   doi = {10.18653/v1/2025.findings-acl.452},
   keywords = {2dr; two; tier; deficiency; resistant; framework; incomplete; multimodal; computer science; artificial intelligence},
-  abstract = {Multimodal learning is garnering significant attention for its capacity to represent diverse human perceptions (e.g., linguistic, acoustic, and visual signals), achieving more natural and intuitive interactions with technology. However, the frequent occurrence of incomplete data, either within a single modality (intra-modality) or across different modalities (inter-modality), presents substantial challenges in reliable semantic interpretation and model reasoning. Furthermore, there is currently no robust representation learning mechanism capable of managing both intra-modality and inter-modality realdata deficiencies. To address this challenge, we present T2DR, a two-tier deficiency-resistant framework for incomplete multimodal learning, which comprises two main modules: (1) IntraModal Deficiency-Resistant module (IADR): To address fine-grained deficiencies, we introduce Intra-Attn to focus on the available data while avoiding excessive suppression of the missing regions. (2) Inter-Modal DeficiencyResistant module (IEDR): To handle coarsegrained deficiencies, we propose the shared feature prediction (SFP) to leverage cross-modal shared features for preliminary data imputation. Subsequently, we apply Inter-Attn to allocate appropriate attention to each modality based on the results from the capability-aware scorer (CAS). Extensive experiments are performed on two well-known multimodal benchmarks, CMU-MOSI and CMU-MOSEI, across various missing scenarios for sentiment analysis. Experimental results show that T2DR significantly outperforms the SOTA models. Code is available at https://github.com/LH019/T2DR.},
-  url = {https://longaspire.github.io/publication/}
+  abstract = {Multimodal learning is garnering significant attention for its capacity to represent diverse human perceptions (e.g., linguistic, acoustic, and visual signals), achieving more natural and intuitive interactions with technology. However, the frequent occurrence of incomplete data, either within a single modality (intra-modality) or across different modalities (inter-modality), presents substantial challenges in reliable semantic interpretation and model reasoning. Furthermore, there is currently no robust representation learning mechanism capable of managing both intra-modality and inter-modality realdata deficiencies. To address this challenge, we present T2DR, a two-tier deficiency-resistant framework for incomplete multimodal learning, which comprises two main modules: (1) IntraModal Deficiency-Resistant module (IADR): To address fine-grained deficiencies, we introduce Intra-Attn to focus on the available data while avoiding excessive suppression of the missing regions. (2) Inter-Modal DeficiencyResistant module (IEDR): To handle coarsegrained deficiencies, we propose the shared feature prediction (SFP) to leverage cross-modal shared features for preliminary data imputation. Subsequently, we apply Inter-Attn to allocate appropriate attention to each modality based on the results from the capability-aware scorer (CAS). Extensive experiments are performed on two well-known multimodal benchmarks, CMU-MOSI and CMU-MOSEI, across various missing scenarios for sentiment analysis. Experimental results show that T2DR significantly outperforms the SOTA models. Code is available at https://github.com/LH019/T2DR.}
 }
 
 @inproceedings{paper-c053,
@@ -632,7 +660,6 @@
   author = {Siru Zhong and Weilin Ruan and Ming Jin and Huan Li and Qingsong Wen and Yuxuan Liang},
   year = {2025},
   booktitle = {The 42th International Conference on Machine Learning (ICML)},
-  doi = {https://icml.cc/virtual/2025/poster/44762},
   keywords = {time; vlm; exploring; multimodal; vision; language; models; augmented},
   abstract = {Recent advancements in time series forecasting have explored augmenting models with text or vision modalities to improve accuracy. While text provides contextual understanding, it often lacks fine-grained temporal details. Conversely, vision captures intricate temporal patterns but lacks semantic context, limiting the complementary potential of these modalities. To address this, we propose \textbackslash\{\}method, a novel multimodal framework that leverages pre-trained Vision-Language Models (VLMs) to bridge temporal, visual, and textual modalities for enhanced forecasting. Our framework comprises three key components: (1) a Retrieval-Augmented Learner, which extracts enriched temporal features through memory bank interactions; (2) a Vision-Augmented Learner, which encodes time series as informative images; and (3) a Text-Augmented Learner, which generates contextual textual descriptions. These components collaborate with frozen pre-trained VLMs to produce multimodal embeddings, which are then fused with temporal features for final prediction. Extensive experiments demonstrate that Time-VLM achieves superior performance, particularly in few-shot and zero-shot scenarios, thereby establishing a new direction for multimodal time series forecasting. Code is available at https://github.com/CityMind-Lab/ICML25-TimeVLM.},
   url = {https://arxiv.org/abs/2502.04395},
@@ -645,7 +672,6 @@
   author = {Jun Zhang and Jue Wang and Huan Li and Lidan Shou and Ke Chen and Yang You and Guiming Xie and Xuejian Gong and and Kunlong Zhou},
   year = {2025},
   booktitle = {The 13th International Conference on Learning Representations (ICLR)},
-  doi = {https://openreview.net/forum?id=s7dkcgprxl},
   keywords = {train; small; infer; large; memory; efficient; lora; training},
   abstract = {Large Language Models (LLMs) have significantly advanced natural language processing with exceptional task generalization capabilities. Low-Rank Adaption (LoRA) offers a cost-effective fine-tuning solution, freezing the original model parameters and training only lightweight, low-rank adapter matrices. However, the memory footprint of LoRA is largely dominated by the original model parameters. To mitigate this, we propose LoRAM, a memory-efficient LoRA training scheme founded on the intuition that many neurons in over-parameterized LLMs have low training utility but are essential for inference. LoRAM presents a unique twist: it trains on a pruned (small) model to obtain pruned low-rank matrices, which are then recovered and utilized with the original (large) model for inference. Additionally, minimal-cost continual pre-training, performed by the model publishers in advance, aligns the knowledge discrepancy between pruned and original models. Our extensive experiments demonstrate the efficacy of LoRAM across various pruning strategies and downstream tasks. For a model with 70 billion parameters, LoRAM enables training on a GPU with only 20G HBM, replacing an A100-80G GPU for LoRA training and 15 GPUs for full fine-tuning. Specifically, QLoRAM implemented by structured pruning combined with 4-bit quantization, for LLaMA-3.1-70B (LLaMA-2-70B), reduces the parameter storage cost that dominates the memory usage in low-rank matrix training by 15.81× (16.95×), while achieving dominant performance gains over both the original LLaMA-3.1-70B (LLaMA-2-70B) and LoRA-trained LLaMA-3.1-8B (LLaMA-2-13B). Code is available at https://github.com/junzhang-zj/LoRAM.},
   url = {https://dblp.org/rec/conf/iclr/ZhangW0SCYXGZ25}
@@ -669,8 +695,7 @@
   booktitle = {2026 ACM SIGMOD International Conference on Management of Data (SIGMOD) Demo},
   doi = {10.1145/3788853.3801580},
   keywords = {chronosbi; supercharging; llm; powered; business; intelligence; pipelines; semantic; business intelligence; pipeline transport},
-  abstract = {Modern business intelligence (BI) systems increasingly rely on large language models (LLMs) to translate natural language (NL) queries into executable domain-specific language (DSL) programs. However, current multi-stage''long-chain'' LLM pipelines suffer from high latency, expensive token overhead, and error propagation, limiting deployment in real enterprise environments. We present ChronosBI, an end-to-end, efficiency-driven BI system that showcases a new execution paradigm for LLM-powered analytics. ChronosBI integrates two synergistic modules: (1) a smart caching engine that accelerates repeated or structurally similar NL queries via skeleton-based matching and few-shot DSL generation, and (2) a reinforcement-learning cost planner that dynamically optimizes the long-chain pipeline (when caching invalidates) by skipping unnecessary steps while maintaining accuracy. Deployed at Xiaohongshu with over 5,000 daily sessions, ChronosBI delivers a 2× speedup while maintaining 84.64\% accuracy. Visitors can explore our live demo (https://dilab-zju.github.io/ChronosBI/) to experience this adaptive, cost-aware generation process, which exemplifies a scalable path for next-generation LLM-based BI systems.},
-  url = {https://longaspire.github.io/publication/}
+  abstract = {Modern business intelligence (BI) systems increasingly rely on large language models (LLMs) to translate natural language (NL) queries into executable domain-specific language (DSL) programs. However, current multi-stage''long-chain'' LLM pipelines suffer from high latency, expensive token overhead, and error propagation, limiting deployment in real enterprise environments. We present ChronosBI, an end-to-end, efficiency-driven BI system that showcases a new execution paradigm for LLM-powered analytics. ChronosBI integrates two synergistic modules: (1) a smart caching engine that accelerates repeated or structurally similar NL queries via skeleton-based matching and few-shot DSL generation, and (2) a reinforcement-learning cost planner that dynamically optimizes the long-chain pipeline (when caching invalidates) by skipping unnecessary steps while maintaining accuracy. Deployed at Xiaohongshu with over 5,000 daily sessions, ChronosBI delivers a 2× speedup while maintaining 84.64\% accuracy. Visitors can explore our live demo (https://dilab-zju.github.io/ChronosBI/) to experience this adaptive, cost-aware generation process, which exemplifies a scalable path for next-generation LLM-based BI systems.}
 }
 
 @inproceedings{paper-c059,
@@ -704,8 +729,7 @@
   year = {2026},
   booktitle = {The 43th International Conference on Machine Learning (ICML)},
   keywords = {hard; head; adaptive; regularization; decoding; time; compression},
-  abstract = {Long-context LLM inference faces a fundamental conflict: head-adaptive compression algorithms (e.g., Top-p nucleus sampling) offer superior accuracy by dynamically fluctuating memory budgets, yet modern inference engines (e.g., vLLM) demand rigid, static memory patterns to leverage CUDA Graphs and PagedAttention. We resolve this "Static-Dynamic" mismatch with HARD-KV, a unified framework that bridges dynamic selection with rigid system constraints. HARD-KV introduces a Cascade Cache hierarchy, managing the token lifecycle across dense, sparse, and condensed tiers. Crucially, we propose a Logits Calibration mechanism that normalizes diverse importance metrics into a unified probability space, enabling consistent Top-p budgeting across heterogeneous heads. To bridge the efficiency gap, we offer a system-level solution, which rewrites fragmented, dynamic indices into contiguous physical layouts compatible with high-performance inference system. Extensive experiments on math-reasoning benchmarks (AIME, U-Math) verify that HARD-KV achieves up to 2x throughput improvement over static baselines while maintaining high-fidelity generation in 10k+ token scenarios. Code is available at https://github.com/SuDIS-ZJU/HARDInfer.},
-  url = {https://longaspire.github.io/publication/}
+  abstract = {Long-context LLM inference faces a fundamental conflict: head-adaptive compression algorithms (e.g., Top-p nucleus sampling) offer superior accuracy by dynamically fluctuating memory budgets, yet modern inference engines (e.g., vLLM) demand rigid, static memory patterns to leverage CUDA Graphs and PagedAttention. We resolve this "Static-Dynamic" mismatch with HARD-KV, a unified framework that bridges dynamic selection with rigid system constraints. HARD-KV introduces a Cascade Cache hierarchy, managing the token lifecycle across dense, sparse, and condensed tiers. Crucially, we propose a Logits Calibration mechanism that normalizes diverse importance metrics into a unified probability space, enabling consistent Top-p budgeting across heterogeneous heads. To bridge the efficiency gap, we offer a system-level solution, which rewrites fragmented, dynamic indices into contiguous physical layouts compatible with high-performance inference system. Extensive experiments on math-reasoning benchmarks (AIME, U-Math) verify that HARD-KV achieves up to 2x throughput improvement over static baselines while maintaining high-fidelity generation in 10k+ token scenarios. Code is available at https://github.com/SuDIS-ZJU/HARDInfer.}
 }
 
 @inproceedings{paper-c062,
@@ -739,8 +763,7 @@
   year = {2026},
   booktitle = {The 43th International Conference on Machine Learning (ICML)},
   keywords = {mitigating; noise; induced; layout; priors; object; counting; diffusion},
-  abstract = {Despite remarkable progress in text-to-image diffusion models, accurately generating the specified number of objects remains a persistent challenge. We identify the initial noise as a primary determinant of spatial layout formation, with early-stage cross-attention serving as the key mechanism that mediates the propagation of noise-induced structures throughout the denoising process. We characterize this phenomenon as Noise-Induced Layout Prior. Leveraging this insight, we propose a novel training-free framework for object counting in diffusion models. Our approach consists of two key components: (1) a Count-Aware Noise Adjustment Strategy, which explicitly manipulates the initial latent noise to align layout formation with the target object count, and (2) an Attention-Guided Layout Consistency Strategy, which performs test-time optimization on early-stage cross-attention to further stabilize layout formation during denoising. Extensive experiments on both single-category and multi-category benchmarks demonstrate that our method consistently outperforms strong diffusion baselines and state-of-the-art object count control methods in terms of counting accuracy and image quality. Code Release: https://github.com/lxlong1201/Mitigate\_Noise\_Prior.},
-  url = {https://longaspire.github.io/publication/}
+  abstract = {Despite remarkable progress in text-to-image diffusion models, accurately generating the specified number of objects remains a persistent challenge. We identify the initial noise as a primary determinant of spatial layout formation, with early-stage cross-attention serving as the key mechanism that mediates the propagation of noise-induced structures throughout the denoising process. We characterize this phenomenon as Noise-Induced Layout Prior. Leveraging this insight, we propose a novel training-free framework for object counting in diffusion models. Our approach consists of two key components: (1) a Count-Aware Noise Adjustment Strategy, which explicitly manipulates the initial latent noise to align layout formation with the target object count, and (2) an Attention-Guided Layout Consistency Strategy, which performs test-time optimization on early-stage cross-attention to further stabilize layout formation during denoising. Extensive experiments on both single-category and multi-category benchmarks demonstrate that our method consistently outperforms strong diffusion baselines and state-of-the-art object count control methods in terms of counting accuracy and image quality. Code Release: https://github.com/lxlong1201/Mitigate\_Noise\_Prior.}
 }
 
 @inproceedings{paper-c065,
@@ -820,6 +843,8 @@
   year = {2026},
   booktitle = {The 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)},
   doi = {10.1145/3770855.3818108},
+  publisher = {ACM},
+  pages = {4604-4615},
   abstract = {Time series anomaly detection (TSAD) has long been a hot research topic in data mining due to its various applications. Recent studies challenge the effectiveness of popular deep learning methods for TSAD, suggesting their failure in detecting subtle and prolonged anomalies. Outlier Exposure (OE) and Masked Autoencoder (MAE) emerge as two promising paradigms (classification and reconstruction) for solving the above problems. However, OE-based methods are constrained by poor generalization, while MAE-based methods are limited by masking misalignment issues. To address these limitations, this paper proposes a novel framework, CoAD, which unifies the two paradigms to leverage their complementary strengths while mitigating their respective weaknesses. In this framework, the classification module generates probability-informed soft masks for the reconstruction module, which in turn alleviates the generalization problem of the classification module. This cooperative design enables CoAD to effectively detect subtle and complex anomalies that are often overlooked by existing methods. Additionally, the classification module is carefully designed to resolve issues related to improper classification granularity and the neglect of frequency information. Extensive experiments on high-quality benchmark datasets, conducted under rigorous evaluation protocols, demonstrate that CoAD significantly outperforms both state-of-the-art deep learning and traditional data mining methods, highlighting the potential of deep learning in TSAD. Moreover, CoAD is lightweight and substantially faster than existing SOTA methods, demonstrating its practical value for large-scale, real-time applications.},
   url = {https://arxiv.org/abs/2605.26193},
   archivePrefix = {arXiv},
@@ -832,7 +857,7 @@
   year = {2026},
   booktitle = {ACM International Conference on Information and Knowledge Management (CIKM) 2026},
   publisher = {ACM},
-  keywords = {Schema Matching; Data Integration; Contrastive Learning; Large Language Model},
+  note = {Accepted for publication},
   url = {https://cikm2026.diag.uniroma1.it/}
 }
 
@@ -841,6 +866,7 @@
   author = {Jiahui Long and Lidan Shou and Huan Li and Ke Chen},
   year = {2026},
   booktitle = {The 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP) Findings},
+  note = {Accepted for publication},
   url = {https://openreview.net/forum?id=nRp3DX9ZrY}
 }
 
@@ -849,6 +875,7 @@
   author = {Chunlin Yu and Ruiqi Xu and Huan Li and Chuliang Weng},
   year = {2026},
   booktitle = {The 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP) Findings},
+  note = {Accepted for publication},
   url = {https://2026.emnlp.org/}
 }
 
@@ -858,6 +885,74 @@
   year = {2026},
   booktitle = {The 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP) Findings},
   url = {https://2026.emnlp.org/}
+}
+
+@inproceedings{paper-c076,
+  title = {VERSE: Improving Tabular Data Tasks with Versatile Schema Description Encoding Based on LLM},
+  author = {Lingxi Cui and Jianfeng Zhang and Yongqin Xu and Tong Wang and Huan Li and Ke Chen and Lidan Shou},
+  year = {2027},
+  booktitle = {The 53rd International Conference on Very Large Data Bases (VLDB 2027), PVLDB Volume 20},
+  publisher = {VLDB Endowment},
+  note = {Accepted for publication}
+}
+
+@inproceedings{paper-c077,
+  title = {Can Complementary Signals Bridge Similarity Islands? Manifold-Augmented Graph Embedding for Multimodal Recommendation},
+  author = {Zhenye Yang and Jinpeng Chen and Wenbo Fu and Jun Ma and Huan Li and Qimin Zhou and Tao Wang and Li Sun and Senzhang Wang},
+  year = {2026},
+  booktitle = {The 40th Annual Conference on Neural Information Processing Systems (NeurIPS), Main Track},
+  note = {Accepted for publication}
+}
+
+@inproceedings{paper-c078,
+  title = {AgentTailor: Dual-Gate LLM-Assisted Re-ranking for Personalized Long-Tail Recommendation},
+  author = {Jinpeng Chen and Zhenye Yang and Huan Li and Kaimin Wei and Senzhang Wang and Hongbo Gao},
+  year = {2026},
+  booktitle = {The 40th Annual Conference on Neural Information Processing Systems (NeurIPS), Main Track},
+  note = {Accepted for publication}
+}
+
+@inproceedings{paper-c079,
+  title = {DSSNet: Deep Spectral Structure Profiling Network for Traffic Flow Prediction},
+  author = {Tao Wang and Zhenye Yang and Hua Lu and Huan Li and Senzhang Wang and Jinpeng Chen},
+  year = {2026},
+  booktitle = {The 40th Annual Conference on Neural Information Processing Systems (NeurIPS), Main Track},
+  note = {Accepted for publication}
+}
+
+@inproceedings{paper-c080,
+  title = {OrangeTree: A Linear and Tree-based Time Series Forecasting Model Supporting Multiple Input and Output Lengths},
+  author = {Yiqi Tang and Zhichen Lai and Yuxuan Yang and Dalin Zhang and Jinpeng Chen and Gang Chen and Huan Li},
+  year = {2026},
+  booktitle = {The 40th Annual Conference on Neural Information Processing Systems (NeurIPS), Main Track},
+  note = {Accepted for publication}
+}
+
+@inproceedings{paper-c081,
+  title = {MedMemoryBench: Benchmarking Agent Memory in Personalized Healthcare},
+  author = {Yihao Wang and Haoran Xu and Renjie Gu and Yixuan Ye and Xinyi Chen and Xinyu Mu and Yuan Gao and Chunxiao Guo and Peng Wei and Jinjie Gu and Huan Li and Ke Chen and Lidan Shou},
+  year = {2026},
+  booktitle = {Conference on Neural Information Processing Systems (NeurIPS) 2026 Evaluations and Datasets Track},
+  note = {Accepted for publication},
+  url = {https://arxiv.org/abs/2605.11814},
+  archivePrefix = {arXiv},
+  eprint = {2605.11814}
+}
+
+@inproceedings{paper-c082,
+  title = {Retrieve, Read, or Reason? Dynamic Action Trajectory Optimization for Multimodal Document Understanding},
+  author = {Jiajun Pan and Qi Zhu and Xiaoling Gu and Jinpeng Chen and Haobo Wang and Binhui Yao and Huan Li},
+  year = {2027},
+  booktitle = {ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) 2027 Research Track, Cycle 1},
+  note = {Accepted for publication}
+}
+
+@inproceedings{paper-c083,
+  title = {REACT: Relevance-Enhanced Adaptive Consensus for Multi-Task Data Selection},
+  author = {Wenxue Cao and Xiu Tang and Huan Li and Sai Wu and Chang Yao and Lidan Shou},
+  year = {2027},
+  booktitle = {The Twentieth International Conference on Web Search and Data Mining (WSDM) 2027 Main Track},
+  note = {Accepted for publication}
 }
 
 @article{paper-j001,
@@ -951,14 +1046,15 @@
 }
 
 @article{paper-j009,
-  title = {Review on session-based recommendation methods},
-  author = {Jinpeng Chen and Haiyang Li and Fan Zhang and Huan Li and and Kaimin Wei},
+  title = {Review on Session-based Recommendation Methods},
+  author = {Jinpeng Chen and Haiyang Li and Fan Zhang and Huan Li and Kaimin Wei},
   year = {2023},
   journal = {Journal of Chinese Information Processing},
-  doi = {http://jcip.cipsc.org.cn/cn/y2023/v37/i3/1},
+  pages = {1-17},
+  volume = {37},
+  number = {3},
   keywords = {review; session; recommendation; methods},
-  abstract = {无PDF，需手动补充},
-  url = {https://longaspire.github.io/publication/}
+  abstract = {In recent years, session-based recommendation methods have attracted extensive attention from academics. With the continuous development of deep learning techniques, different model structures have been used in session-based recommendation methods, such as Recurrent Neural Networks, Attention Mechanism, and Graph Neural Networks. This paper conducts a detailed analysis, classification, and comparison over these models, and expounds on the target problems and shortcomings of these methods. In particular, this paper first compares these session-based recommendation methods with the traditional recommendation methods, and expounds the main advantages and disadvantages of the session-based recommendation methods through investigation. Subsequently, this paper details how complex data and information are modeled in session-based recommendation models, as well as the problems that these models can solve. Finally, this paper discusses and ideatifies the challenges and potential research directions in session-based recommendations.}
 }
 
 @article{paper-j010,
@@ -1000,6 +1096,9 @@
   year = {2024},
   journal = {IEEE Transactions on Knowledge and Data Engineering (TKDE)},
   doi = {10.1109/tkde.2024.3523043},
+  pages = {1167-1181},
+  volume = {37},
+  number = {3},
   keywords = {frame; feature; rectification; class; imbalance; learning},
   abstract = {Class imbalance learning is a challenging task in machine learning applications. To balance training data, traditional class imbalance learning approaches, such as class resampling or reweighting, are commonly applied in the literature. However, these methods can have significant limitations, particularly in the presence of noisy data, missing values, or when applied to advanced learning paradigms like semi-supervised or federated learning. To address these limitations, this paper proposes a novel and theoretically-ensured latent Feature Rectification method for clAss iMbalance lEarning (FRAME). The proposed FRAME can automatically learn multiple centroids for each class in the latent space and then perform class balancing. Unlike data-level methods, FRAME balances feature in the latent space rather than the original space. Compared to algorithm-level methods, FRAME can distinguish different classes based on distance without the need to adjust the learning algorithms. Through latent feature rectification, FRAME can effectively mitigate contaminated noises/missing values without worrying about structural variations in the data. In order to accommodate a wider range of applications, this paper extends FRAME to the following three main learning paradigms: fully-supervised learning, semi-supervised learning, and federated learning.Extensiveexperimentson10binary-classdatasetsdemonstrate that our FRAME can achieve competitive performance than the state-of-the-art methods and its robustness to noises/missing values.},
   url = {https://dblp.org/rec/journals/tkde/ChengSZLLC25}
@@ -1022,6 +1121,9 @@
   year = {2024},
   journal = {IEEE Transactions on Knowledge and Data Engineering (TKDE)},
   doi = {10.1109/tkde.2024.3489796},
+  pages = {794-809},
+  volume = {37},
+  number = {2},
   keywords = {modeling; monitoring; indoor; populations; sparse; positioning; data; computer science; data modeling; data mining},
   abstract = {In large venues like shopping malls and airports, knowledge on the indoor populations fuels applications such as business analytics, venue management, and safety control. In this work, we provide means of modeling populations in partitions of indoor space offline and of monitoring indoor populations continuously, by using indoor positioning data. However, the low-sampling rates of indoor positioning render the data temporally and spatially sparse, which in turn renders the offline capture of indoor populations challenging. It is even more challenging to continuously monitor indoor populations, as positioning data may be missing or not ready yet at the current moment. To address these challenges, we first enable probabilistic modeling of populations in indoor space partitions as Normal distributions. Based on that, we propose two learning-based estimators for on-the-fly prediction of population distributions. Leveraging the prediction-based schemes, we provide a unified continuous query processing framework for a type of query that enables continuous monitoring of populated partitions. The framework encompasses caching and result validity mechanisms to reduce cost and maintain monitoring effectiveness. Extensive experiments on two real data sets show that the proposed estimators are able to outperform the state-of-the-art alternatives and that the query processing framework is effective and efficient.},
   url = {https://dblp.org/rec/journals/tkde/LiLLJ25},
@@ -1059,6 +1161,9 @@
   year = {2025},
   journal = {IEEE Transactions on Knowledge and Data Engineering (TKDE)},
   doi = {10.1109/tkde.2025.3638888},
+  pages = {1174-1188},
+  volume = {38},
+  number = {2},
   keywords = {lighttr; lightweight; incremental; framework; federated; trajectory; recovery; enhanced data rates for gsm evolution; embedding; feature (linguistics)},
   abstract = {With the proliferation of GPS-equipped edge devices, huge trajectory data are generated and accumulated in various domains, driving numerous urban applications. However, due to the limited data acquisition capabilities of edge devices, many trajectories are often recorded at low sampling rates, reducing the effectiveness of these applications. To address this issue, we aim to recover high-sample-rate trajectories from low-samplerate ones enhancing the usability of trajectory data. Recent approaches to trajectory recovery often assume centralized data storage, which can lead to catastrophic forgetting, where previously learned knowledge is entirely forgotten when new data arrives. This not only poses privacy risks but also degrades performance in decentralized settings where data streams into the system incrementally. To enable decentralized training and streaming trajectory recovery, we propose a Lightweight incremental framework for federated Trajectory Recovery, called LightTR+, which is based on a client-server architecture. Given the limited processing capabilities of edge devices, LightTR+ includes a lightweight local trajectory embedding module that enhances computational efficiency without compromising feature extraction capabilities. To mitigate catastrophic forgetting, we propose an intra-domain knowledge distillation module. Additionally, LightTR+ features a meta-knowledge enhanced local-global training scheme, which reduces communication costs between the server and clients, further improving efficiency. Extensive experiments offer insight into the effectiveness and efficiency of LightTR+.},
   url = {https://dblp.org/rec/journals/tkde/MiaoLZLGYZLJ26}
@@ -1070,9 +1175,12 @@
   year = {2025},
   journal = {IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD)},
   doi = {10.1109/tcad.2025.3641876},
+  publisher = {IEEE},
+  pages = {3957-3970},
+  volume = {45},
+  number = {8},
   keywords = {pimshare; scheduling; multi; dnn; inference; processing; memory; accelerated},
-  abstract = {Deep neural network (DNN) models are crucial for Internet-of-Things (IoT) applications. In a multi-access edge computing (MEC) system, IoT devices dispatch their requests to a nearby edge server to accelerate DNN inference. Recently, processing-in-memory (PIM) accelerators have emerged for DNN inference due to their power and area efficiency. However, current scheduling methods primarily focus on single-DNN workloads and do not fully utilize PIM’s potential for managing multiDNN workloads in MEC scenarios. Additionally, PIM accelerators face challenges such as inflexible resource allocation and costly write operations, constraining the direct application of GPU scheduling techniques. In this paper, we define the multiDNN scheduling problem on the PIM accelerator. To reduce the problem’s complexity, we propose a heuristic optimization algorithm, called Leader-Follower. Using this algorithm, we present PIMSHARE, a scheduler for the PIM accelerator to process multi-DNN workloads. PIMSHARE schedules multiDNN inference requests to enable both temporal and spatial multiplexing, which can enhance hardware utilization. Compared with baseline scheduling methods, including those adapted from GPU scheduling, PIMSHARE can achieve up to a two-orderof-magnitude improvement in throughput and scale the high throughput to workloads containing 18 DNN models. In addition, PIMSHARE reduces write operations and processing latency.},
-  url = {https://longaspire.github.io/publication/}
+  abstract = {Deep neural network (DNN) models are crucial for Internet-of-Things (IoT) applications. In a multi-access edge computing (MEC) system, IoT devices dispatch their requests to a nearby edge server to accelerate DNN inference. Recently, processing-in-memory (PIM) accelerators have emerged for DNN inference due to their power and area efficiency. However, current scheduling methods primarily focus on single-DNN workloads and do not fully utilize PIM’s potential for managing multiDNN workloads in MEC scenarios. Additionally, PIM accelerators face challenges such as inflexible resource allocation and costly write operations, constraining the direct application of GPU scheduling techniques. In this paper, we define the multiDNN scheduling problem on the PIM accelerator. To reduce the problem’s complexity, we propose a heuristic optimization algorithm, called Leader-Follower. Using this algorithm, we present PIMSHARE, a scheduler for the PIM accelerator to process multi-DNN workloads. PIMSHARE schedules multiDNN inference requests to enable both temporal and spatial multiplexing, which can enhance hardware utilization. Compared with baseline scheduling methods, including those adapted from GPU scheduling, PIMSHARE can achieve up to a two-orderof-magnitude improvement in throughput and scale the high throughput to workloads containing 18 DNN models. In addition, PIMSHARE reduces write operations and processing latency.}
 }
 
 @article{paper-j020,
@@ -1099,24 +1207,30 @@
 
 @article{paper-j022,
   title = {TailorEdit: An Adaptive Framework for Instruction-Guided Fashion Image Editing},
-  author = {Xiaoling Gu and Lingda Zhu and Yongkang Wong and Zhou Yu and Huan Li and Zizhao Wu and and Mohan Kankanhalli},
+  author = {Xiaoling Gu and Lingda Zhu and Yongkang Wong and Zhou Yu and Huan Li and Zizhao Wu and Mohan S. Kankanhalli},
   year = {2026},
   journal = {IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)},
   doi = {10.1109/tcsvt.2026.3657731},
+  publisher = {IEEE},
+  pages = {8080-8091},
+  volume = {36},
+  number = {6},
   keywords = {tailoredit; adaptive; framework; instruction; guided; fashion; image; editing},
-  abstract = {Fashion image editing has garnered significant attention due to its growing demand in e-commerce, social media, and virtual try-on applications. However, existing methods are typically designed for specific editing tasks in isolation, lacking a unified framework capable of handling diverse editing requirements. This work addresses this limitation from two critical perspectives. First, we construct InstructFashion, a large-scale, high-quality dataset specifically curated for instruction-guided fashion image editing. It is generated through carefully designed pipelines that cover four distinct editing tasks. Second, we propose TailorEdit, an adaptive framework for instruction-guided fashion image editing. It integrates human segmentation mapbased denoising guidance, modular LoRA-based editing experts, and a dynamic expert routing mechanism to enable precise and semantically coherent modifications. Extensive quantitative and qualitative evaluations demonstrate that TailorEdit consistently outperforms state-of-the-art methods in terms of realism, coherence, and instruction adherence. Our code is available at https://github.com/EndaJude/TailorEdit.},
-  url = {https://longaspire.github.io/publication/}
+  abstract = {Fashion image editing has garnered significant attention due to its growing demand in e-commerce, social media, and virtual try-on applications. However, existing methods are typically designed for specific editing tasks in isolation, lacking a unified framework capable of handling diverse editing requirements. This work addresses this limitation from two critical perspectives. First, we construct InstructFashion, a large-scale, high-quality dataset specifically curated for instruction-guided fashion image editing. It is generated through carefully designed pipelines that cover four distinct editing tasks. Second, we propose TailorEdit, an adaptive framework for instruction-guided fashion image editing. It integrates human segmentation mapbased denoising guidance, modular LoRA-based editing experts, and a dynamic expert routing mechanism to enable precise and semantically coherent modifications. Extensive quantitative and qualitative evaluations demonstrate that TailorEdit consistently outperforms state-of-the-art methods in terms of realism, coherence, and instruction adherence. Our code is available at https://github.com/EndaJude/TailorEdit.}
 }
 
 @article{paper-j023,
-  title = {AdaCTSi: Adaptive Correlated Time Series Imputation for Changing Environments},
-  author = {Zhichen Lai and Huan Li and Dalin Zhang and Dong Gong and Lina Yao and and Christian S. Jensen},
+  title = {Impute On-Demand: Adaptive Correlated Time Series Imputation for Changing Environments},
+  author = {Zhichen Lai and Huan Li and Dalin Zhang and Dong Gong and Lina Yao and Christian S. Jensen},
   year = {2026},
   journal = {IEEE Transactions on Knowledge and Data Engineering (TKDE)},
   doi = {10.1109/TKDE.2026.3717792},
+  publisher = {IEEE},
+  pages = {6701-6715},
+  volume = {38},
+  number = {10},
   keywords = {impute on-demand; adaptive; correlated time series; time series imputation; changing environments; sensor failure; resource-adaptive inference},
-  abstract = {Imputation is a well-established data cleaning task within the database community, with deep learning leading the research frontier. In Internet of Things (IoT) applications, vast amounts of Correlated Time Series (CTS) data are generated, often encountering quality issues that necessitate imputation. However, current research predominantly emphasizes accuracy, often neglecting the adaptability required for ever-changing IoT environments. Existing methods struggle with sensor failures because CTS imputation relies on correlations between sensors, cannot selectively impute specific sensors, and use static architectures that fail to adapt to changing resource availability. To tackle these limitations, we propose ADACTSI, an adaptive CTS imputer for changing environments. The architecture integrates a One-shot Temporal Convolutional Network with a Learned Time-Sensor Index Table to extract and decouple complex spatio-temporal features into sensor-wise embeddings, enabling adaptation to inputs from sensor subsets. Sparse Spatial Attention and Correlation-Weighted Sensor Selection identify the most informative sensors and extract spatial correlations. Experiments across twelve baseline methods, three adaptability scenarios, and five benchmark datasets show that ADACTSI reduces MAE by 33.1\% on average over the strongest baseline on each dataset, while supporting sensor-subset and resource-adaptive inference with a single trained model. Its modest memory footprint also allows it to run on commodity computing devices, including MCUs.},
-  url = {https://longaspire.github.io/publication/}
+  abstract = {Imputation is a well-established data cleaning task within the database community, with deep learning leading the research frontier. In Internet of Things (IoT) applications, vast amounts of Correlated Time Series (CTS) data are generated, often encountering quality issues that necessitate imputation. However, current research predominantly emphasizes accuracy, often neglecting the adaptability required for ever-changing IoT environments. Existing methods struggle with sensor failures because CTS imputation relies on correlations between sensors, cannot selectively impute specific sensors, and use static architectures that fail to adapt to changing resource availability. To tackle these limitations, we propose ADACTSI, an adaptive CTS imputer for changing environments. The architecture integrates a One-shot Temporal Convolutional Network with a Learned Time-Sensor Index Table to extract and decouple complex spatio-temporal features into sensor-wise embeddings, enabling adaptation to inputs from sensor subsets. Sparse Spatial Attention and Correlation-Weighted Sensor Selection identify the most informative sensors and extract spatial correlations. Experiments across twelve baseline methods, three adaptability scenarios, and five benchmark datasets show that ADACTSI reduces MAE by 33.1\% on average over the strongest baseline on each dataset, while supporting sensor-subset and resource-adaptive inference with a single trained model. Its modest memory footprint also allows it to run on commodity computing devices, including MCUs.}
 }
 
 @misc{preprint-token-economics,
@@ -1127,16 +1241,6 @@
   url = {https://arxiv.org/abs/2605.09104},
   archivePrefix = {arXiv},
   eprint = {2605.09104}
-}
-
-@misc{preprint-medmemorybench,
-  title = {MedMemoryBench: Benchmarking Agent Memory in Personalized Healthcare},
-  author = {Yihao Wang and Haoran Xu and Renjie Gu and Yixuan Ye and Xinyi Chen and Xinyu Mu and Yuan Gao and Chunxiao Guo and Peng Wei and Jinjie Gu and Huan Li and Ke Chen and Lidan Shou},
-  year = {2026},
-  howpublished = {arXiv preprint},
-  url = {https://arxiv.org/abs/2605.11814},
-  archivePrefix = {arXiv},
-  eprint = {2605.11814}
 }
 
 @misc{preprint-lattearena,

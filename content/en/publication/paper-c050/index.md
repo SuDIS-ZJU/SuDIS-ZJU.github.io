@@ -44,6 +44,4 @@ links:
     url: "https://dblp.org/rec/conf/emnlp/JiZXCSCL25"
   - name: "arXiv"
     url: "https://arxiv.org/abs/2508.16201"
-  - name: "Project"
-    url: "https://longaspire.github.io/publication/"
 ---

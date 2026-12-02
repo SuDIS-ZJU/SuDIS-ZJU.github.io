@@ -36,6 +36,5 @@ keywords:
   - "counting"
   - "diffusion"
 links:
-  - name: "Project"
-    url: "https://longaspire.github.io/publication/"
+  []
 ---

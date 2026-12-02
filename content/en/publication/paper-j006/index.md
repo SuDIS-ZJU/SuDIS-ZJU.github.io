@@ -40,6 +40,6 @@ aliases:
 links:
   - name: "DBLP"
     url: "https://dblp.org/rec/journals/csur/LiLJTC23"
-  - name: "Project"
-    url: "https://longaspire.github.io/publication/"
+  - name: "Open Access"
+    url: "https://longaspire.github.io/publication/sid/CSUR_2021_GreenOA.pdf"
 ---

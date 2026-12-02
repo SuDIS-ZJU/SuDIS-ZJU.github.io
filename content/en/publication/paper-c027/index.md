@@ -41,6 +41,4 @@ aliases:
 links:
   - name: "DBLP"
     url: "https://dblp.org/rec/conf/cikm/DingL0S23"
-  - name: "Project"
-    url: "https://longaspire.github.io/publication/"
 ---

@@ -38,6 +38,4 @@ aliases:
 links:
   - name: "DBLP"
     url: "https://dblp.org/rec/journals/corr/abs-2407-21523"
-  - name: "Project"
-    url: "https://longaspire.github.io/publication/"
 ---

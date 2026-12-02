@@ -22,7 +22,7 @@ social: []
 publications:
   - title: "CogSQL: A Cognitive framework for enhancing large language models in text-to-SQL translation"
     venue: "The 39th Annual AAAI Conference on Artificial Intelligence (AAAI)"
-    year: 2024
+    year: 2025
     kind: "Conference"
     rankings:
       - "CCF-A"

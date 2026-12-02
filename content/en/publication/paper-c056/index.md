@@ -37,12 +37,9 @@ keywords:
   - "efficient"
   - "lora"
   - "training"
-doi: "https://openreview.net/forum?id=s7dkcgprxl"
 links:
   - name: "DBLP"
     url: "https://dblp.org/rec/conf/iclr/ZhangW0SCYXGZ25"
   - name: "OpenReview"
-    url: "https://openreview.net/pdf/cbca92115de2acffddff06a2424cae7b43f898ca.pdf"
-  - name: "Project"
-    url: "https://longaspire.github.io/publication/"
+    url: "https://openreview.net/forum?id=s7dkcgprxl"
 ---

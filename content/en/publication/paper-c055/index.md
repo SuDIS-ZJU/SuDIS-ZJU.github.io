@@ -33,10 +33,9 @@ keywords:
   - "language"
   - "models"
   - "augmented"
-doi: "https://icml.cc/virtual/2025/poster/44762"
 links:
   - name: "arXiv"
     url: "https://arxiv.org/abs/2502.04395"
-  - name: "Project"
-    url: "https://longaspire.github.io/publication/"
+  - name: "Conference"
+    url: "https://icml.cc/virtual/2025/poster/44762"
 ---

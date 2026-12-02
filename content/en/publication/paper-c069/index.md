@@ -36,6 +36,4 @@ keywords:
 links:
   - name: "arXiv"
     url: "https://arxiv.org/abs/2602.10146"
-  - name: "Project"
-    url: "https://longaspire.github.io/publication/"
 ---

@@ -45,6 +45,4 @@ links:
     url: "https://dblp.org/rec/journals/pacmmod/000100J0023"
   - name: "arXiv"
     url: "https://arxiv.org/abs/2302.11974"
-  - name: "Project"
-    url: "https://longaspire.github.io/publication/"
 ---

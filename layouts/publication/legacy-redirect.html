@@ -1,0 +1,14 @@
+{{- $target := .Params.redirect_to -}}
+<!doctype html>
+<html lang="{{ .Lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <title>{{ .Title }}</title>
+  <link rel="canonical" href="{{ $target | absURL }}">
+  <meta http-equiv="refresh" content="0; url={{ $target }}">
+</head>
+<body>
+  <a href="{{ $target }}">View the formal publication</a>
+</body>
+</html>

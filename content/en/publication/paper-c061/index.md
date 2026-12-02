@@ -40,6 +40,5 @@ keywords:
   - "time"
   - "compression"
 links:
-  - name: "Project"
-    url: "https://longaspire.github.io/publication/"
+  []
 ---

@@ -41,6 +41,4 @@ links:
     url: "https://dblp.org/rec/conf/kdd/MaT000025"
   - name: "arXiv"
     url: "https://arxiv.org/abs/2502.15296"
-  - name: "Project"
-    url: "https://longaspire.github.io/publication/"
 ---

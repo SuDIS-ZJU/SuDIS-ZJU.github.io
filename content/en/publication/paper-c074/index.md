@@ -18,6 +18,7 @@ publication_kind: "conference"
 slug: "paper-c074"
 design:
   css_class: single-language-section
+accepted: true
 venue_rankings:
   - "CCF-A"
   - "CORE-A"

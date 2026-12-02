@@ -34,6 +34,4 @@ aliases:
 links:
   - name: "DBLP"
     url: "https://dblp.org/rec/journals/fdata/LiLCL22"
-  - name: "Project"
-    url: "https://longaspire.github.io/publication/"
 ---

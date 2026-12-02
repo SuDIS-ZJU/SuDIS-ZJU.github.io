@@ -8,7 +8,7 @@ people_sort_key: "2021-wu yifan"
 grad: 5
 superuser: false
 profile_kind: "student"
-role: "2021 Direct-entry PhD Student"
+role: "2021 Direct-entry PhD graduate"
 supervision: "co_supervised"
 organizations:
   - name: "Zhejiang University"
@@ -22,6 +22,14 @@ social:
     icon_pack: "fas"
     link: "https://onefanwu.github.io/"
 publications:
+  - title: "SafeLoad: Efficient admission control framework for identifying memory-overloading queries in cloud data warehouses"
+    venue: "The 52nd International Conference on Very Large Data Bases (VLDB)"
+    year: 2026
+    kind: "Journal · Conference"
+    rankings:
+      - "CCF-A"
+      - "CORE-A*"
+    url: "/en/publication/paper-c049/"
   - title: "ScaleSense: Cost-Intelligent Scaling Framework via Learned Resource Estimation in Alibaba AnalyticDB"
     venue: "The 52nd International Conference on Very Large Data Bases (VLDB) Industry"
     year: 2026
@@ -37,22 +45,14 @@ publications:
     rankings:
       []
     url: "/en/publication/preprint-token-economics/"
-  - title: "SafeLoad: Efficient admission control framework for identifying memory-overloading queries in cloud data warehouses"
-    venue: "The 51th International Conference on Very Large Data Bases (VLDB)"
-    year: 2025
-    kind: "Conference"
-    rankings:
-      - "CCF-A"
-      - "CORE-A*"
-    url: "/en/publication/paper-c049/"
   - title: "HyperMR: Efficient hypergraph-enhanced matrix storage on compute-in-memory architecture"
     venue: "2025 ACM SIGMOD International Conference on Management of Data (SIGMOD)"
-    year: 2024
+    year: 2025
     kind: "Conference"
     rankings:
       - "CCF-A"
       - "CORE-A*"
     url: "/en/publication/paper-c033/"
 user_groups:
-  - "Phd Students"
+  - "Alumni"
 ---

@@ -20,12 +20,14 @@ internships:
 social: []
 publications:
   - title: "MedMemoryBench: Benchmarking Agent Memory in Personalized Healthcare"
-    venue: "arXiv preprint"
+    venue: "Conference on Neural Information Processing Systems (NeurIPS) 2026 Evaluations and Datasets Track"
     year: 2026
-    kind: "Preprint"
+    kind: "Conference"
+    accepted: true
     rankings:
-      []
-    url: "/en/publication/preprint-medmemorybench/"
+      - "CCF-A"
+      - "CORE-A*"
+    url: "/en/publication/paper-c081/"
 user_groups:
   - "Phd Students"
 ---

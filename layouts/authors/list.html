@@ -40,6 +40,7 @@
               <a href="{{ .url }}">{{ .title }}</a>
               <span class="publication-venue">{{ .venue }}, {{ .year }}</span>
               {{ with .kind }}<span class="publication-kind"> · {{ if eq $.Lang "zh" }}{{ if eq . "Journal" }}期刊{{ else if eq . "Conference" }}会议论文{{ else if eq . "Demo" }}Demo{{ else if eq . "Workshop" }}Workshop{{ else if eq . "Tutorial" }}Tutorial{{ else }}预印本{{ end }}{{ else }}{{ . }}{{ end }}</span>{{ end }}
+              {{ if .accepted }}<span class="publication-status"> · Accepted</span>{{ end }}
               {{ with .rankings }}{{ if gt (len .) 0 }}<span class="publication-rankings"> · {{ if eq $.Lang "zh" }}{{ delimit . " · " }}{{ else }}{{ delimit . " · " }}{{ end }}</span>{{ end }}{{ end }}
             </li>
           {{ end }}

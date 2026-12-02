@@ -43,6 +43,4 @@ links:
     url: "https://dblp.org/rec/conf/sigir/ChenH0WCWYJ25"
   - name: "arXiv"
     url: "https://arxiv.org/abs/2507.04623"
-  - name: "Project"
-    url: "https://longaspire.github.io/publication/"
 ---

@@ -12,8 +12,8 @@ author_links:
     url: "/authors/yifan-wu/home/"
   - name: "Huan Li"
     url: "/authors/huan-li/home/"
-date: "2024-01-01"
-publishDate: "2024-01-01"
+date: "2025-01-01"
+publishDate: "2025-01-01"
 publication_types:
   - "paper-conference"
 publication: "2025 ACM SIGMOD International Conference on Management of Data (SIGMOD)"
@@ -41,6 +41,4 @@ doi: "10.1145/3709695"
 links:
   - name: "DBLP"
     url: "https://dblp.org/rec/journals/pacmmod/WuCCJLS25"
-  - name: "Project"
-    url: "https://longaspire.github.io/publication/"
 ---

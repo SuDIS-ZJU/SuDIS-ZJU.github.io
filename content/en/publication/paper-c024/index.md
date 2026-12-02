@@ -43,6 +43,4 @@ links:
     url: "https://dblp.org/rec/journals/pvldb/LiLLJPM23"
   - name: "arXiv"
     url: "https://arxiv.org/abs/2311.07344"
-  - name: "Project"
-    url: "https://longaspire.github.io/publication/"
 ---

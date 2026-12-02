@@ -37,6 +37,4 @@ doi: "10.18653/v1/2025.findings-emnlp.948"
 links:
   - name: "DBLP"
     url: "https://dblp.org/rec/conf/emnlp/YuLCS25"
-  - name: "Project"
-    url: "https://longaspire.github.io/publication/"
 ---

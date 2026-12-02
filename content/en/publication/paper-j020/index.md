@@ -40,6 +40,4 @@ doi: "10.1109/tkde.2026.3677245"
 links:
   - name: "DBLP"
     url: "https://dblp.org/rec/journals/tkde/ChenZLLWWJ26"
-  - name: "Project"
-    url: "https://longaspire.github.io/publication/"
 ---
