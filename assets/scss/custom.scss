@@ -1,0 +1,197 @@
+// Publication and directory presentation styles (light & dark theme aware).
+
+.pub-filter-bar {
+  align-items: center;
+}
+
+.archive-arrow-btn {
+  padding: 0.15rem 0.45rem;
+  color: var(--bs-secondary-color, #6c757d);
+  font-size: 0.9rem;
+  line-height: 1;
+  text-decoration: none;
+  opacity: 0.55;
+  transition: opacity 0.15s ease;
+
+  &:hover,
+  &:focus {
+    opacity: 1;
+    text-decoration: none;
+  }
+}
+
+.pub-badge {
+  font-weight: 500;
+}
+
+.pub-summary {
+  margin-top: 0.25rem;
+}
+
+.pub-gate-btn {
+  min-width: 11rem;
+}
+
+.pub-item {
+  border-radius: 0.4rem;
+  transition: box-shadow 0.25s ease, background-color 0.25s ease;
+}
+
+@keyframes sudis-highlight-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(75, 139, 245, 0.55);
+    background-color: rgba(75, 139, 245, 0.14);
+  }
+  70% {
+    box-shadow: 0 0 0 8px rgba(75, 139, 245, 0);
+    background-color: rgba(75, 139, 245, 0.08);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(75, 139, 245, 0);
+    background-color: transparent;
+  }
+}
+
+.pub-highlight {
+  outline: 2px solid rgba(75, 139, 245, 0.7);
+  outline-offset: 4px;
+  border-radius: 0.4rem;
+  animation: sudis-highlight-pulse 2.5s ease-out 1;
+}
+
+.people-person-card {
+  margin-bottom: 1rem;
+  transition: flex-basis 0.2s ease;
+
+  .portrait-title {
+    width: 100%;
+
+    .people-member-name {
+      margin: 0 0 0.25rem;
+      color: inherit;
+      font-size: 1.05rem;
+      font-weight: 600;
+      line-height: 1.3;
+      opacity: 1;
+    }
+  }
+
+  .supervision-badge {
+    display: inline-block;
+    margin-top: 0.35rem;
+    padding: 0.1rem 0.5rem;
+    border: 1px solid rgba(128, 128, 128, 0.35);
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    opacity: 0.85;
+  }
+
+  &.is-expanded {
+    flex: 0 0 100%;
+    max-width: 100%;
+
+    .people-person-trigger {
+      max-width: 24rem;
+      margin: 0 auto;
+    }
+  }
+}
+
+.people-person-trigger {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 5.75rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid rgba(128, 128, 128, 0.28);
+  border-radius: 0.55rem;
+  background-color: rgba(128, 128, 128, 0.06);
+  color: inherit;
+  text-align: center;
+  cursor: default;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+
+  &:focus-visible {
+    outline: 2px solid rgba(75, 139, 245, 0.75);
+    outline-offset: 3px;
+  }
+}
+
+button.people-person-trigger {
+  cursor: pointer;
+
+  &:hover,
+  &:focus-visible,
+  &[aria-expanded="true"] {
+    border-color: rgba(75, 139, 245, 0.55);
+    background-color: rgba(75, 139, 245, 0.1);
+  }
+}
+
+.people-expand-indicator {
+  display: inline-block;
+  margin-top: 0.35rem;
+  font-size: 0.75rem;
+  line-height: 1;
+  opacity: 0.55;
+  transition: transform 0.15s ease;
+}
+
+.people-person-trigger[aria-expanded="true"] .people-expand-indicator {
+  transform: rotate(180deg);
+}
+
+.people-member-role {
+  margin: 0;
+  font-size: 0.85rem;
+  opacity: 0.82;
+}
+
+.people-detail-panel {
+  max-width: 52rem;
+  margin: 0.75rem auto 0;
+  padding: 1rem 1.25rem;
+  border: 1px solid rgba(128, 128, 128, 0.28);
+  border-radius: 0.5rem;
+  background-color: rgba(128, 128, 128, 0.06);
+  text-align: left;
+}
+
+.people-detail-section + .people-detail-section {
+  margin-top: 0.9rem;
+}
+
+.people-detail-heading {
+  margin: 0 0 0.35rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  opacity: 0.78;
+}
+
+.people-detail-text {
+  margin: 0 0 0.45rem;
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+.people-detail-list {
+  margin: 0;
+  padding-left: 1.2rem;
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+.people-pub-meta {
+  font-size: 0.84rem;
+  opacity: 0.78;
+}
+
+.people-detail-links {
+  display: flex;
+  flex-wrap: wrap;
+}

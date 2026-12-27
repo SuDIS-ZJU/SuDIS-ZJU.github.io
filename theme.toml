@@ -1,0 +1,12 @@
+name = "SuDIS@ZJU"
+license = "MIT"
+licenselink = "https://github.com/SuDIS-ZJU/SuDIS-ZJU.github.io/blob/main/LICENSE.md"
+description = "Public website for the Sustainable Data Intelligence and Data Systems research group at Zhejiang University."
+homepage = "https://github.com/SuDIS-ZJU/SuDIS-ZJU.github.io"
+demosite = "https://sudis-zju.github.io/"
+tags = ["academic", "university", "research", "publications", "multilingual", "responsive"]
+features = ["research publication system", "bilingual content", "member profiles", "search"]
+
+[author]
+  name = "SuDIS@ZJU"
+  homepage = "https://sudis-zju.github.io/"

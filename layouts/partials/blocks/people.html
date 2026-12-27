@@ -1,0 +1,30 @@
+{{/* Hugo Blox: People (client-rendered directory container). */}}
+{{ $page := .wcPage }}
+{{ $block := .wcBlock }}
+
+<div class="row justify-content-center people-widget">
+  {{ with $block.content.title }}
+    <div class="section-heading col-12 mb-3 text-center">
+      <h1 class="mb-0">{{ . | markdownify | emojify }}</h1>
+      {{ with $block.content.subtitle }}<p class="mt-1">{{ . | markdownify | emojify }}</p>{{ end }}
+    </div>
+  {{ end }}
+  {{ with $block.content.text }}
+    <div class="col-md-12">{{ . | emojify | $page.RenderString }}</div>
+  {{ end }}
+  <div class="col-12">
+    <div id="people-directory-root" data-people-src="/assets/people-directory.dat" data-lang="{{ $page.Lang }}" data-user-groups="{{ ($block.content.user_groups | default (slice)) | jsonify }}"></div>
+    <noscript>
+      <p class="text-muted text-center my-4">
+        {{ if eq $page.Lang "zh" }}
+          请启用 JavaScript 查看团队成员目录。
+        {{ else }}
+          JavaScript is required to display the team directory.
+        {{ end }}
+      </p>
+    </noscript>
+  </div>
+</div>
+
+<script src="/js/obfuscated-codec.js" defer></script>
+<script src="/js/people-directory.js" defer></script>
